@@ -6,7 +6,7 @@
 
 ## In Progress
 
-- [ ] Set up GitHub Pages deployment
+(none)
 
 ## Done
 
@@ -16,3 +16,4 @@
 - [x] Fill in design document (vision, goals, features)
 - [x] Decide tech stack
 - [x] Set up project scaffold
+- [x] Set up GitHub Pages deployment

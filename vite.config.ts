@@ -3,8 +3,10 @@ import { VitePWA } from 'vite-plugin-pwa'
 import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
+const base = '/JapLingo/'
+
 export default defineConfig({
-  base: '/JapLingo/',
+  base,
   plugins: [
     react(),
     VitePWA({
@@ -15,13 +17,13 @@ export default defineConfig({
         short_name: 'JapLingo',
         description: 'Personal Japanese vocabulary and kanji review app',
         lang: 'en',
-        start_url: '/',
+        start_url: base,
         theme_color: '#bc002d',
         background_color: '#ffffff',
         display: 'standalone',
         icons: [
           {
-            src: '/favicon.svg',
+            src: `${base}favicon.svg`,
             sizes: 'any',
             type: 'image/svg+xml',
             purpose: 'any',
