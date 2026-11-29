@@ -31,6 +31,19 @@ JapLingo is a personal Japanese learning app, built by me, for me. Its core purp
 - Export/import doubles as the backup and device-migration path
 - A sync backend for multi-device use is a future option, not a first-version concern
 
+## Tech Stack
+
+| Piece | Choice |
+|---|---|
+| UI framework | React |
+| Language | TypeScript |
+| Build tool | Vite |
+| Local database | Dexie.js (on IndexedDB) |
+| Localization | i18next (react-i18next) |
+| PWA support | vite-plugin-pwa |
+| Styling | Plain CSS, Tailwind as a possible later upgrade |
+| Hosting | GitHub Pages |
+
 ## Features
 
 Priorities: **Must** = needed for the first usable version · **Should** = soon after · **Could** = nice to have · **Later** = planned, once the core is solid.
