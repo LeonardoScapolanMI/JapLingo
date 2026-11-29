@@ -2,8 +2,8 @@
 
 ## To Do
 
-- [ ] Set up project scaffold
 - [ ] Set up GitHub Pages deployment
+- [ ] Create app icons (PWA + apple-touch)
 
 ## In Progress
 
@@ -16,3 +16,4 @@
 - [x] Create design document skeleton
 - [x] Fill in design document (vision, goals, features)
 - [x] Decide tech stack
+- [x] Set up project scaffold
