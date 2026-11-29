@@ -2,12 +2,11 @@
 
 ## To Do
 
-- [ ] Set up GitHub Pages deployment
 - [ ] Create app icons (PWA + apple-touch)
 
 ## In Progress
 
-(none)
+- [ ] Set up GitHub Pages deployment
 
 ## Done
 
