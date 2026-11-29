@@ -1,0 +1,85 @@
+# JapLingo: Design Document
+
+> 🚧 **Working draft.** This is a living document. Every section is open to revision as the project evolves.
+
+## Vision
+
+JapLingo is a personal Japanese learning app, built by me, for me. Its core purpose: **a place to review the vocabulary and kanji I've collected, based on my own progress.** I add what I encounter in my studies; the app brings it back to me for review. It is a review tool shaped by my collection, not a course with a fixed curriculum.
+
+## Goals
+
+- **Capture anything, fast**: adding a word or kanji I just encountered must take seconds, not minutes
+- **Nothing gets forgotten**: everything in my collection comes back for review regularly
+- **My data stays mine**: export and import at any time, no lock-in, plain portable formats
+- **Frictionless daily use**: short, simple review sessions I actually keep coming back to
+
+## Non-Goals
+
+- Single-user app: no accounts, authentication, or multi-user features
+- Not a course or curriculum app: no lessons to unlock, no fixed learning path
+- Not a dictionary or translation tool
+- No bundled decks or starter content; the app starts empty and grows with the user
+- No social features (friends, leaderboards)
+- Kana and grammar support are **planned for later**, deliberately out of the first version
+
+## Platform
+
+**Progressive Web App (PWA).** Runs in the browser; on iPhone it's installed via Safari's *Add to Home Screen* and behaves like a native app, with no App Store, no Apple developer account, and no fees. The same app works on any desktop or Android browser.
+
+- Hosted as a static site on free hosting (e.g., GitHub Pages)
+- **Local-first data**: the collection lives in the browser's storage (IndexedDB), which works offline, stays private, and requires no backend
+- Export/import doubles as the backup and device-migration path
+- A sync backend for multi-device use is a future option, not a first-version concern
+
+## Features
+
+Priorities: **Must** = needed for the first usable version · **Should** = soon after · **Could** = nice to have · **Later** = planned, once the core is solid.
+
+### Vocabulary Management (*Must*)
+
+Add, edit, delete, and browse vocabulary. Entries are created by the user as they encounter words in their studies (textbooks, media, reading...). The collection starts empty; it is the user's personal material.
+
+### Vocabulary Review (*Must*)
+
+Review sessions over the vocabulary collection. First version keeps ordering deliberately simple: **least-recently-reviewed first**, so every item cycles back fairly. Spaced repetition arrives later as its own upgrade (see Smart Scheduling below).
+
+### Kanji Management & Review (*Must*)
+
+The same mechanics as vocabulary, applied to kanji: add kanji entries (meaning, readings), review them in sessions.
+
+### Export / Import (*Must*)
+
+The collection can be exported and imported at any time: data portability, backup, and the path for moving to another device (data is local-first, per browser).
+
+### Localization (*Must*)
+
+The UI is available in both English and Italian, switchable in-app. All interface strings go through a localization (i18n) module from the start; no hardcoded text.
+
+### Smart Scheduling (SRS) (*Should*)
+
+Spaced repetition: items answered correctly come back later, failed items return sooner. Grows out of the simple first-version scheduling.
+
+### Progress Stats (*Should*)
+
+Simple visibility into the collection: total items, items reviewed, session history.
+
+### Kana Practice (*Later*)
+
+Drills for hiragana and katakana. Planned, but after vocabulary and kanji are solid.
+
+### Grammar Lessons & Quizzes (*Later*)
+
+Short grammar points with practice quizzes. Planned for a later phase.
+
+## Open Questions
+
+- What fields make up a vocabulary entry? A kanji entry? (word, reading, meaning, example, tags...)
+- Export format: CSV, JSON, Anki-compatible?
+
+## Future Ideas
+
+- Sync between devices (small backend)
+- Anki deck import
+- Example sentences with a furigana toggle
+- Listening practice with audio
+- Typing practice with a Japanese IME

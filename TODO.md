@@ -1,4 +1,4 @@
-# JapLingo — Todo
+# JapLingo: Todo
 
 ## To Do
 
@@ -13,3 +13,5 @@
 
 - [x] Set up GitHub repository
 - [x] Create README
+- [x] Create design document skeleton
+- [x] Fill in design document (vision, goals, features)

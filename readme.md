@@ -2,19 +2,15 @@
 
 A Japanese language learning application.
 
-> 🚧 **Status:** Early development — this project is just getting started.
+> 🚧 **Status:** Early development; this project is just getting started.
 
 ## About
 
 JapLingo aims to make learning Japanese engaging and effective, with a focus on practical, interactive practice rather than rote memorization.
 
-## Planned Features
+## Documentation
 
-- Hiragana and katakana practice
-- Vocabulary training with spaced repetition
-- Kanji study with readings and example words
-- Grammar lessons and quizzes
-- Progress tracking
+The core of the app is reviewing vocabulary and kanji from your own collection; kana and grammar support are planned for later. See the [Design Document](docs/design.md) for the full picture.
 
 ## Getting Started
 
