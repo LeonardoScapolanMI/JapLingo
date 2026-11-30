@@ -40,6 +40,7 @@ JapLingo is a personal Japanese learning app, built by me, for me. Its core purp
 | Build tool | Vite |
 | Local database | Dexie.js (on IndexedDB) |
 | Localization | i18next (react-i18next) |
+| Kana/romaji conversion | WanaKana |
 | PWA support | vite-plugin-pwa |
 | Styling | Plain CSS, Tailwind as a possible later upgrade |
 | Hosting | GitHub Pages |
@@ -51,6 +52,26 @@ Priorities: **Must** = needed for the first usable version · **Should** = soon 
 ### Vocabulary Management (*Must*)
 
 Add, edit, delete, and browse vocabulary. Entries are created by the user as they encounter words in their studies (textbooks, media, reading...). The collection starts empty; it is the user's personal material.
+
+An entry contains:
+
+- **Word**: the spelling as written in Japanese (kanji and/or kana)
+- **Reading**: the pronunciation in hiragana, required only when the word contains kanji
+- **Romaji**: the pronunciation written in Latin letters, generated automatically from the kana (via WanaKana) and editable by hand
+- **Translations**: the meaning in each configured translation language (see Translation Language Settings); only the primary is required at insertion
+- **Examples**: one or more usage examples; each is a Japanese sentence with a translation in each configured translation language (same rule as word translations: primary required, the rest optional)
+- **Tags**: free-form labels for grouping and filtering (e.g., a word could carry the tags name, food, and object)
+
+The collection view lists all words and supports filtering by tag.
+
+### Translation Language Settings (*Must*)
+
+Translation languages are configured independently of the UI language. The user maintains a list of languages to keep translations in, with one marked as primary.
+
+- Adding a word: translations can be entered for any configured language; only the primary is required
+- Adding a language later: existing words simply lack that translation until it is filled in by editing the word
+- Switching the primary: words without a translation in the new primary fall back to showing the translations that do exist
+- Initially, Italian (primary) and English are the configured languages
 
 ### Vocabulary Review (*Must*)
 
@@ -86,7 +107,7 @@ Short grammar points with practice quizzes. Planned for a later phase.
 
 ## Open Questions
 
-- What fields make up a vocabulary entry? A kanji entry? (word, reading, meaning, example, tags...)
+- What fields make up a kanji entry?
 - Export format: CSV, JSON, Anki-compatible?
 
 ## Future Ideas

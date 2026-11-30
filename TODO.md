@@ -2,6 +2,7 @@
 
 ## To Do
 
+- [ ] Build vocabulary review session (least-recently-reviewed first)
 - [ ] Create app icons (PWA + apple-touch)
 
 ## In Progress
@@ -17,3 +18,5 @@
 - [x] Decide tech stack
 - [x] Set up project scaffold
 - [x] Set up GitHub Pages deployment
+- [x] Build vocabulary entry form (add and edit, with all fields)
+- [x] Build vocabulary list with tag filtering
