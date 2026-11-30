@@ -7,6 +7,11 @@ const base = '/JapLingo/'
 
 export default defineConfig({
   base,
+  // Listen on all network interfaces so the dev server is reachable
+  // from other devices on the LAN (e.g., iPhone via Safari).
+  server: {
+    host: true,
+  },
   plugins: [
     react(),
     VitePWA({
