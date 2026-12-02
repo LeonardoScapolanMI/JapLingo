@@ -293,3 +293,16 @@ body {
 .lang-row > span:first-child {
   flex: 1;
 }
+
+/* Data import/export */
+
+.data-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.data-message {
+  margin-top: 12px;
+}

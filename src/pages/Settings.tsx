@@ -1,5 +1,6 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState, type ChangeEvent } from 'react'
 import { useTranslation } from 'react-i18next'
+import { buildBackup, downloadBackup, importBackup, parseBackup } from '../db/backup'
 import { type AppSettings } from '../db/db'
 import { getSettings, saveSettings } from '../db/settings'
 import { AVAILABLE_TRANSLATION_LANGUAGES, languageName } from '../languages'
@@ -8,6 +9,9 @@ import { setLanguage, type AppLanguage } from '../i18n'
 export function Settings() {
   const { t, i18n } = useTranslation()
   const [settings, setSettings] = useState<AppSettings | null>(null)
+  const [message, setMessage] = useState('')
+  const mergeInputRef = useRef<HTMLInputElement>(null)
+  const replaceInputRef = useRef<HTMLInputElement>(null)
 
   useEffect(() => {
     void getSettings().then(setSettings)
@@ -20,6 +24,27 @@ export function Settings() {
   async function update(next: AppSettings) {
     setSettings(next)
     await saveSettings(next)
+  }
+
+  async function handleExport() {
+    downloadBackup(await buildBackup())
+  }
+
+  async function handleImport(event: ChangeEvent<HTMLInputElement>, mode: 'merge' | 'replace') {
+    const file = event.target.files?.[0]
+    event.target.value = ''
+    if (!file) return
+    try {
+      const backup = parseBackup(await file.text())
+      if (mode === 'replace' && !window.confirm(t('settings.replaceConfirm'))) return
+      const result = await importBackup(backup, mode)
+      setMessage(
+        t('settings.importResult', { added: result.addedVocab, skipped: result.skippedVocab }),
+      )
+      void getSettings().then(setSettings)
+    } catch {
+      setMessage(t('settings.importError'))
+    }
   }
 
   const addable = AVAILABLE_TRANSLATION_LANGUAGES.filter(
@@ -100,6 +125,42 @@ export function Settings() {
           </select>
         </label>
       )}
+
+      <h2>{t('settings.data')}</h2>
+      <div className="data-actions">
+        <button type="button" className="btn ghost" onClick={() => void handleExport()}>
+          {t('settings.export')}
+        </button>
+        <button
+          type="button"
+          className="btn ghost"
+          onClick={() => mergeInputRef.current?.click()}
+        >
+          {t('settings.importMerge')}
+        </button>
+        <button
+          type="button"
+          className="btn danger"
+          onClick={() => replaceInputRef.current?.click()}
+        >
+          {t('settings.importReplace')}
+        </button>
+      </div>
+      <input
+        ref={mergeInputRef}
+        type="file"
+        accept="application/json,.json"
+        hidden
+        onChange={(e) => void handleImport(e, 'merge')}
+      />
+      <input
+        ref={replaceInputRef}
+        type="file"
+        accept="application/json,.json"
+        hidden
+        onChange={(e) => void handleImport(e, 'replace')}
+      />
+      {message && <p className="hint data-message">{message}</p>}
     </main>
   )
 }

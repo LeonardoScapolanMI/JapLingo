@@ -83,7 +83,13 @@ The same mechanics as vocabulary, applied to kanji: add kanji entries (meaning, 
 
 ### Export / Import (*Must*)
 
-The collection can be exported and imported at any time: data portability, backup, and the path for moving to another device (data is local-first, per browser).
+The data can be exported and imported at any time: data portability, backup, and the path for moving to another device (data is local-first, per browser).
+
+- Format: a single JSON file, `japlingo-backup-YYYY-MM-DD.json`, stamped with a format version
+- Scope: a full snapshot of vocabulary, kanji, and settings
+- Import modes:
+  - **Merge**: adds only entries that do not exist yet (vocabulary matched by word + reading, kanji by character); imported entries get fresh IDs; current settings are kept
+  - **Replace**: wipes all current data and restores the backup exactly, settings included, behind a confirmation prompt
 
 ### Localization (*Must*)
 
@@ -108,12 +114,12 @@ Short grammar points with practice quizzes. Planned for a later phase.
 ## Open Questions
 
 - What fields make up a kanji entry?
-- Export format: CSV, JSON, Anki-compatible?
 
 ## Future Ideas
 
 - Sync between devices (small backend)
 - Anki deck import
+- CSV export (spreadsheet-friendly)
 - Example sentences with a furigana toggle
 - Listening practice with audio
 - Typing practice with a Japanese IME

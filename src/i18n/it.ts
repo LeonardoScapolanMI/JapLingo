@@ -41,5 +41,13 @@ export default {
     makePrimary: 'Imposta come primaria',
     addLanguage: 'Aggiungi lingua',
     remove: 'Rimuovi',
+    data: 'Dati',
+    export: 'Esporta backup',
+    importMerge: 'Importa (unisci)',
+    importReplace: 'Importa (sostituisci)',
+    replaceConfirm:
+      'Verranno sostituite TUTTE le parole, i kanji e le impostazioni con il backup. Continuare?',
+    importResult: '{{added}} parole aggiunte, {{skipped}} saltate come duplicati.',
+    importError: 'Impossibile importare il file. È un backup di JapLingo?',
   },
 } as const

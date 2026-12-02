@@ -20,3 +20,4 @@
 - [x] Set up GitHub Pages deployment
 - [x] Build vocabulary entry form (add and edit, with all fields)
 - [x] Build vocabulary list with tag filtering
+- [x] Build export/import (JSON backup, merge and replace)

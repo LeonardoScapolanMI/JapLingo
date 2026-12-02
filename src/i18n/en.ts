@@ -41,5 +41,13 @@ export default {
     makePrimary: 'Set as primary',
     addLanguage: 'Add language',
     remove: 'Remove',
+    data: 'Data',
+    export: 'Export backup',
+    importMerge: 'Import (merge)',
+    importReplace: 'Import (replace)',
+    replaceConfirm:
+      'This replaces ALL current words, kanji and settings with the backup. Continue?',
+    importResult: '{{added}} words added, {{skipped}} skipped as duplicates.',
+    importError: 'Could not import the file. Is it a JapLingo backup?',
   },
 } as const
