@@ -47,7 +47,9 @@ export default {
     importReplace: 'Importa (sostituisci)',
     replaceConfirm:
       'Verranno sostituite TUTTE le parole, i kanji e le impostazioni con il backup. Continuare?',
+    replaceWordsConfirm:
+      'Verranno sostituite TUTTE le parole con la lista importata. Kanji e impostazioni restano invariati. Continuare?',
     importResult: '{{added}} parole aggiunte, {{skipped}} saltate come duplicati.',
-    importError: 'Impossibile importare il file. È un backup di JapLingo?',
+    importError: 'Impossibile importare il file. Deve essere un backup di JapLingo o una lista di parole.',
   },
 } as const

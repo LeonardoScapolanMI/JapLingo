@@ -90,6 +90,9 @@ The data can be exported and imported at any time: data portability, backup, and
 - Import modes:
   - **Merge**: adds only entries that do not exist yet (vocabulary matched by word + reading, kanji by character); imported entries get fresh IDs; current settings are kept
   - **Replace**: wipes all current data and restores the backup exactly, settings included, behind a confirmation prompt
+- A bare word list is also accepted on import: a JSON array in the same shape as the backup's `vocab` portion, where only `word` is required and missing fields are defaulted
+  - **Merge**: same duplicate rules as a backup
+  - **Replace**: replaces only the vocabulary; kanji and settings are kept, behind a confirmation prompt
 
 ### Localization (*Must*)
 

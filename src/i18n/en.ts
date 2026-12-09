@@ -47,7 +47,9 @@ export default {
     importReplace: 'Import (replace)',
     replaceConfirm:
       'This replaces ALL current words, kanji and settings with the backup. Continue?',
+    replaceWordsConfirm:
+      'This replaces ALL current words with the imported list. Kanji and settings are kept. Continue?',
     importResult: '{{added}} words added, {{skipped}} skipped as duplicates.',
-    importError: 'Could not import the file. Is it a JapLingo backup?',
+    importError: 'Could not import the file. It must be a JapLingo backup or a list of words.',
   },
 } as const

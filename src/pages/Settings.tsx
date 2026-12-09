@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ChangeEvent } from 'react'
 import { useTranslation } from 'react-i18next'
-import { buildBackup, downloadBackup, importBackup, parseBackup } from '../db/backup'
+import { buildBackup, downloadBackup, importData, parseImportFile } from '../db/backup'
 import { type AppSettings } from '../db/db'
 import { getSettings, saveSettings } from '../db/settings'
 import { AVAILABLE_TRANSLATION_LANGUAGES, languageName } from '../languages'
@@ -35,9 +35,11 @@ export function Settings() {
     event.target.value = ''
     if (!file) return
     try {
-      const backup = parseBackup(await file.text())
-      if (mode === 'replace' && !window.confirm(t('settings.replaceConfirm'))) return
-      const result = await importBackup(backup, mode)
+      const importFile = parseImportFile(await file.text())
+      const confirmKey =
+        importFile.kind === 'backup' ? 'settings.replaceConfirm' : 'settings.replaceWordsConfirm'
+      if (mode === 'replace' && !window.confirm(t(confirmKey))) return
+      const result = await importData(importFile, mode)
       setMessage(
         t('settings.importResult', { added: result.addedVocab, skipped: result.skippedVocab }),
       )
