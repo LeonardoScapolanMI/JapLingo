@@ -3,6 +3,11 @@ import { useTranslation } from 'react-i18next'
 import { buildBackup, downloadBackup, importData, parseImportFile } from '../db/backup'
 import { type AppSettings } from '../db/db'
 import { getSettings, saveSettings } from '../db/settings'
+import {
+  DEFAULT_WORDLISTS,
+  importDefaultWordlist,
+  type DefaultWordlist,
+} from '../db/wordlists'
 import { AVAILABLE_TRANSLATION_LANGUAGES, languageName } from '../languages'
 import { setLanguage, type AppLanguage } from '../i18n'
 
@@ -10,6 +15,7 @@ export function Settings() {
   const { t, i18n } = useTranslation()
   const [settings, setSettings] = useState<AppSettings | null>(null)
   const [message, setMessage] = useState('')
+  const [busyWordlist, setBusyWordlist] = useState<string | null>(null)
   const mergeInputRef = useRef<HTMLInputElement>(null)
   const replaceInputRef = useRef<HTMLInputElement>(null)
 
@@ -46,6 +52,24 @@ export function Settings() {
       void getSettings().then(setSettings)
     } catch {
       setMessage(t('settings.importError'))
+    }
+  }
+
+  async function handleImportWordlist(list: DefaultWordlist) {
+    setBusyWordlist(list.id)
+    try {
+      const result = await importDefaultWordlist(list)
+      setMessage(
+        t('settings.wordlistImportResult', {
+          list: t(`wordlists.${list.id}.name`),
+          added: result.addedVocab,
+          skipped: result.skippedVocab,
+        }),
+      )
+    } catch {
+      setMessage(t('settings.wordlistImportError'))
+    } finally {
+      setBusyWordlist(null)
     }
   }
 
@@ -162,6 +186,25 @@ export function Settings() {
         hidden
         onChange={(e) => void handleImport(e, 'replace')}
       />
+
+      <h2>{t('settings.defaultWordlists')}</h2>
+      <p className="hint">{t('settings.defaultWordlistsHint')}</p>
+      <ul className="wordlist-list">
+        {DEFAULT_WORDLISTS.map((list) => (
+          <li key={list.id} className="wordlist-row">
+            <span>{t(`wordlists.${list.id}.name`)}</span>
+            <button
+              type="button"
+              className="btn ghost"
+              disabled={busyWordlist !== null}
+              onClick={() => void handleImportWordlist(list)}
+            >
+              {t('settings.importWordlist')}
+            </button>
+          </li>
+        ))}
+      </ul>
+
       {message && <p className="hint data-message">{message}</p>}
     </main>
   )

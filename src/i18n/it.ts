@@ -52,5 +52,16 @@ export default {
       'Verranno sostituite TUTTE le parole con la lista importata. Kanji e impostazioni restano invariati. Continuare?',
     importResult: '{{added}} parole aggiunte, {{skipped}} saltate come duplicati.',
     importError: 'Impossibile importare il file. Deve essere un backup di JapLingo o una lista di parole.',
+    defaultWordlists: 'Liste predefinite',
+    defaultWordlistsHint:
+      'Liste iniziali incluse nell\'app. L\'importazione aggiunge solo le parole che non hai già.',
+    importWordlist: 'Importa',
+    wordlistImportResult: '{{list}}: {{added}} parole aggiunte, {{skipped}} saltate come duplicati.',
+    wordlistImportError: 'Impossibile importare la lista predefinita.',
+  },
+  wordlists: {
+    days: {
+      name: 'Giorni della settimana',
+    },
   },
 } as const

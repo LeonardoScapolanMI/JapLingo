@@ -18,7 +18,7 @@ JapLingo is a personal Japanese learning app, built by me, for me. Its core purp
 - Single-user app: no accounts, authentication, or multi-user features
 - Not a course or curriculum app: no lessons to unlock, no fixed learning path
 - Not a dictionary or translation tool
-- No bundled decks or starter content; the app starts empty and grows with the user
+- No bundled decks or curriculum: the app starts empty and grows with the user, with only a few curated starter lists importable from Settings (see Default Wordlists)
 - No social features (friends, leaderboards)
 - Kana and grammar support are **planned for later**, deliberately out of the first version
 
@@ -95,6 +95,12 @@ The data can be exported and imported at any time: data portability, backup, and
   - **Merge**: same duplicate rules as a backup
   - **Replace**: replaces only the vocabulary; kanji and settings are kept, behind a confirmation prompt
 - Automatic backup: tested on iPhone and rejected. A download on the first open of the day works, but iOS shows a system popup for every download, which is too intrusive for daily use. Export and import stay manual.
+
+### Default Wordlists (*Should*)
+
+A few curated starter lists live in the repository under `public/wordlists` and ship with the app; the PWA precaches them so they are available offline. They can be imported from Settings at any time: importing merges the words into the collection with the same duplicate rules as a word-list import (matched by word + reading), so re-importing after edits is safe and never overwrites the user's own entries.
+
+To add a list: drop a JSON file (a bare word list) in `public/wordlists`, register it in `src/db/wordlists.ts`, and add its localized name to the i18n resources.
 
 ### Localization (*Must*)
 

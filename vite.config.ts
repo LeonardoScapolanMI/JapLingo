@@ -16,7 +16,8 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.svg'],
+      // Precache the default wordlists so they can be imported offline.
+      includeAssets: ['favicon.svg', 'wordlists/*.json'],
       manifest: {
         name: 'JapLingo',
         short_name: 'JapLingo',

@@ -52,5 +52,16 @@ export default {
       'This replaces ALL current words with the imported list. Kanji and settings are kept. Continue?',
     importResult: '{{added}} words added, {{skipped}} skipped as duplicates.',
     importError: 'Could not import the file. It must be a JapLingo backup or a list of words.',
+    defaultWordlists: 'Default wordlists',
+    defaultWordlistsHint:
+      'Starter lists bundled with the app. Importing adds only the words you do not have yet.',
+    importWordlist: 'Import',
+    wordlistImportResult: '{{list}}: {{added}} words added, {{skipped}} skipped as duplicates.',
+    wordlistImportError: 'Could not import the default wordlist.',
+  },
+  wordlists: {
+    days: {
+      name: 'Days of the week',
+    },
   },
 } as const

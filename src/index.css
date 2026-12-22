@@ -155,6 +155,11 @@ body {
   font-weight: 500;
 }
 
+.btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
 .add-word {
   margin-top: 4px;
 }
@@ -308,4 +313,29 @@ body {
 
 .data-message {
   margin-top: 12px;
+}
+
+/* Default wordlists */
+
+.wordlist-list {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.wordlist-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.wordlist-row > span:first-child {
+  flex: 1;
 }
