@@ -31,6 +31,7 @@ export function VocabForm({ entry, settings, onDone }: Props) {
     })),
   )
   const [tags, setTags] = useState(entry?.tags.join(', ') ?? '')
+  const [notes, setNotes] = useState(entry?.notes ?? '')
 
   const hasKanji = [...word].some((char) => isKanji(char))
 
@@ -74,6 +75,7 @@ export function VocabForm({ entry, settings, onDone }: Props) {
         translations: trimValues(example.translations),
       })),
       tags: [...new Set(tags.split(',').map((tag) => tag.trim()).filter(Boolean))],
+      notes: notes.trim() || undefined,
       createdAt: entry?.createdAt ?? now,
       lastReviewedAt: entry?.lastReviewedAt,
       reviewCount: entry?.reviewCount ?? 0,
@@ -177,6 +179,11 @@ export function VocabForm({ entry, settings, onDone }: Props) {
         <label className="field stacked">
           {t('form.tags')}
           <input value={tags} onChange={(e) => setTags(e.target.value)} />
+        </label>
+
+        <label className="field stacked">
+          {t('form.notes')}
+          <textarea rows={3} value={notes} onChange={(e) => setNotes(e.target.value)} />
         </label>
 
         <div className="form-actions">

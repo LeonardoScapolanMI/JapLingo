@@ -22,3 +22,4 @@
 - [x] Build vocabulary list with tag filtering
 - [x] Build export/import (JSON backup, merge and replace)
 - [x] Allow importing a bare word list (JSON array of word entries)
+- [x] Add notes field to words

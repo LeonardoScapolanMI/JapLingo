@@ -15,6 +15,7 @@ export interface VocabEntry {
   translations: Record<string, string>
   examples: Example[]
   tags: string[]
+  notes?: string
   createdAt: number
   lastReviewedAt?: number
   reviewCount: number

@@ -145,6 +145,7 @@ function normalizeVocabEntry(entry: RawVocabEntry): VocabEntry {
     tags: Array.isArray(entry.tags)
       ? entry.tags.filter((tag): tag is string => typeof tag === 'string')
       : [],
+    notes: entry.notes,
     createdAt: entry.createdAt ?? Date.now(),
     lastReviewedAt: entry.lastReviewedAt,
     reviewCount: entry.reviewCount ?? 0,

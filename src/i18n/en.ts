@@ -28,6 +28,7 @@ export default {
     addExample: 'Add example',
     removeExample: 'Remove example',
     tags: 'Tags (comma-separated)',
+    notes: 'Notes',
     save: 'Save',
     cancel: 'Cancel',
     delete: 'Delete',

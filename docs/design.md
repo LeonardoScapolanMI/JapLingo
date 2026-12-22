@@ -61,6 +61,7 @@ An entry contains:
 - **Translations**: the meaning in each configured translation language (see Translation Language Settings); only the primary is required at insertion
 - **Examples**: one or more usage examples; each is a Japanese sentence with a translation in each configured translation language (same rule as word translations: primary required, the rest optional)
 - **Tags**: free-form labels for grouping and filtering (e.g., a word could carry the tags name, food, and object)
+- **Notes**: a free-form field where anything can be written (mnemonics, context, doubts, reminders); optional, shown in the entry form only, not in the collection list
 
 The collection view lists all words and supports filtering by tag.
 
@@ -93,6 +94,7 @@ The data can be exported and imported at any time: data portability, backup, and
 - A bare word list is also accepted on import: a JSON array in the same shape as the backup's `vocab` portion, where only `word` is required and missing fields are defaulted
   - **Merge**: same duplicate rules as a backup
   - **Replace**: replaces only the vocabulary; kanji and settings are kept, behind a confirmation prompt
+- Automatic backup: tested on iPhone and rejected. A download on the first open of the day works, but iOS shows a system popup for every download, which is too intrusive for daily use. Export and import stay manual.
 
 ### Localization (*Must*)
 
