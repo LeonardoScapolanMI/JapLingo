@@ -1,0 +1,79 @@
+[
+  {
+    "word": "月曜日",
+    "reading": "げつようび",
+    "romaji": "getsuyoubi",
+    "translations": { "it": "lunedì", "en": "Monday" },
+    "tags": ["time", "day"]
+  },
+  {
+    "word": "火曜日",
+    "reading": "かようび",
+    "romaji": "kayoubi",
+    "translations": { "it": "martedì", "en": "Tuesday" },
+    "tags": ["time", "day"]
+  },
+  {
+    "word": "水曜日",
+    "reading": "すいようび",
+    "romaji": "suiyoubi",
+    "translations": { "it": "mercoledì", "en": "Wednesday" },
+    "tags": ["time", "day"]
+  },
+  {
+    "word": "木曜日",
+    "reading": "もくようび",
+    "romaji": "mokuyoubi",
+    "translations": { "it": "giovedì", "en": "Thursday" },
+    "tags": ["time", "day"]
+  },
+  {
+    "word": "金曜日",
+    "reading": "きんようび",
+    "romaji": "kin'youbi",
+    "translations": { "it": "venerdì", "en": "Friday" },
+    "tags": ["time", "day"]
+  },
+  {
+    "word": "土曜日",
+    "reading": "どようび",
+    "romaji": "doyoubi",
+    "translations": { "it": "sabato", "en": "Saturday" },
+    "tags": ["time", "day"]
+  },
+  {
+    "word": "日曜日",
+    "reading": "にちようび",
+    "romaji": "nichiyoubi",
+    "translations": { "it": "domenica", "en": "Sunday" },
+    "tags": ["time", "day"]
+  },
+  {
+    "word": "何曜日",
+    "reading": "なんようび",
+    "romaji": "nan'youbi",
+    "translations": { "it": "che giorno della settimana", "en": "what day of the week" },
+    "tags": ["time", "day"]
+  },
+  {
+    "word": "今日",
+    "reading": "きょう",
+    "romaji": "kyou",
+    "translations": { "it": "oggi", "en": "today" },
+    "tags": ["time", "day"]
+  },
+  {
+    "word": "明日",
+    "reading": "あした",
+    "romaji": "ashita",
+    "translations": { "it": "domani", "en": "tomorrow" },
+    "tags": ["time", "day"]
+  },
+  {
+    "word": "昨日",
+    "reading": "きのう",
+    "romaji": "kinou",
+    "translations": { "it": "ieri", "en": "yesterday" },
+    "tags": ["time", "day"]
+  }
+]
