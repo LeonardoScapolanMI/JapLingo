@@ -1,0 +1,289 @@
+[
+  {
+    "word": "人",
+    "reading": "ひと",
+    "romaji": "hito",
+    "translations": { "it": "persona", "en": "person" },
+    "tags": ["people"]
+  },
+  {
+    "word": "男の人",
+    "reading": "おとこのひと",
+    "romaji": "otoko no hito",
+    "translations": { "it": "uomo", "en": "man" },
+    "tags": ["people"]
+  },
+  {
+    "word": "女の人",
+    "reading": "おんなのひと",
+    "romaji": "onna no hito",
+    "translations": { "it": "donna", "en": "woman" },
+    "tags": ["people"]
+  },
+  {
+    "word": "男の子",
+    "reading": "おとこのこ",
+    "romaji": "otoko no ko",
+    "translations": { "it": "ragazzo", "en": "boy" },
+    "tags": ["people"]
+  },
+  {
+    "word": "医者",
+    "reading": "いしゃ",
+    "romaji": "isha",
+    "translations": { "it": "dottore", "en": "doctor" },
+    "tags": ["people"]
+  },
+  {
+    "word": "弁護士",
+    "reading": "べんごし",
+    "romaji": "bengoshi",
+    "translations": { "it": "avvocato", "en": "lawyer" },
+    "tags": ["people"]
+  },
+  {
+    "word": "先生",
+    "reading": "せんせい",
+    "romaji": "sensei",
+    "translations": { "it": "insegnante", "en": "teacher" },
+    "tags": ["people", "school"]
+  },
+  {
+    "word": "学生",
+    "reading": "がくせい",
+    "romaji": "gakusei",
+    "translations": { "it": "studente", "en": "student" },
+    "tags": ["people", "school"]
+  },
+  {
+    "word": "友達",
+    "reading": "ともだち",
+    "romaji": "tomodachi",
+    "translations": { "it": "amico", "en": "friend" },
+    "tags": ["people"]
+  },
+  {
+    "word": "彼女",
+    "reading": "かのじょ",
+    "romaji": "kanojo",
+    "translations": { "it": "lei; ragazza", "en": "she, her; girlfriend" },
+    "tags": ["people"]
+  },
+  {
+    "word": "コーチ",
+    "reading": "コーチ",
+    "romaji": "koochi",
+    "translations": { "it": "allenatore", "en": "coach" },
+    "tags": ["people", "sport"]
+  },
+  {
+    "word": "子供",
+    "reading": "こども",
+    "romaji": "kodomo",
+    "translations": { "it": "bambino", "en": "child" },
+    "tags": ["people"]
+  },
+  {
+    "word": "警察",
+    "reading": "けいさつ",
+    "romaji": "keisatsu",
+    "translations": { "it": "polizia", "en": "the police" },
+    "tags": ["people"]
+  },
+  {
+    "word": "監督",
+    "reading": "かんとく",
+    "romaji": "kantoku",
+    "translations": { "it": "regista", "en": "director" },
+    "tags": ["people"]
+  },
+  {
+    "word": "バンド",
+    "reading": "バンド",
+    "romaji": "bando",
+    "translations": { "it": "band", "en": "band" },
+    "tags": ["people", "music"]
+  },
+  {
+    "word": "俳優",
+    "reading": "はいゆう",
+    "romaji": "haiyuu",
+    "translations": { "it": "attore", "en": "actor" },
+    "tags": ["people"]
+  },
+  {
+    "word": "エンジニア",
+    "reading": "エンジニア",
+    "romaji": "enjinia",
+    "translations": { "it": "ingegnere", "en": "engineer" },
+    "tags": ["people"]
+  },
+  {
+    "word": "クライアント",
+    "reading": "クライアント",
+    "romaji": "kuraianto",
+    "translations": { "it": "cliente", "en": "client" },
+    "tags": ["people", "work"]
+  },
+  {
+    "word": "メンズ",
+    "reading": "メンズ",
+    "romaji": "menzu",
+    "translations": { "it": "reparto uomo (abbigliamento)", "en": "men's (fashion)" },
+    "tags": ["people", "clothes"],
+    "notes": "Per dire \"uomo\" (persona) usa 男の人."
+  },
+  {
+    "word": "レディース",
+    "reading": "レディース",
+    "romaji": "rediisu",
+    "translations": { "it": "reparto donna (abbigliamento)", "en": "women's (fashion)" },
+    "tags": ["people", "clothes"],
+    "notes": "Per dire \"donna\" (persona) usa 女の人."
+  },
+  {
+    "word": "店員",
+    "reading": "てんいん",
+    "romaji": "tenin",
+    "translations": { "it": "commesso", "en": "clerk, shop assistant" },
+    "tags": ["people"]
+  },
+  {
+    "word": "目",
+    "reading": "め",
+    "romaji": "me",
+    "translations": { "it": "occhio", "en": "eye" },
+    "tags": ["body"]
+  },
+  {
+    "word": "耳",
+    "reading": "みみ",
+    "romaji": "mimi",
+    "translations": { "it": "orecchio", "en": "ear" },
+    "tags": ["body"]
+  },
+  {
+    "word": "家族",
+    "reading": "かぞく",
+    "romaji": "kazoku",
+    "translations": { "it": "famiglia", "en": "family" },
+    "tags": ["family"],
+    "notes": "ご家族 = la famiglia di qualcun altro (forma di cortesia)."
+  },
+  {
+    "word": "父",
+    "reading": "ちち",
+    "romaji": "chichi",
+    "translations": { "it": "(mio) padre", "en": "(one's own) father" },
+    "tags": ["family"]
+  },
+  {
+    "word": "母",
+    "reading": "はは",
+    "romaji": "haha",
+    "translations": { "it": "(mia) madre", "en": "(one's own) mother" },
+    "tags": ["family"]
+  },
+  {
+    "word": "兄弟",
+    "reading": "きょうだい",
+    "romaji": "kyoudai",
+    "translations": { "it": "fratelli, sorelle", "en": "siblings" },
+    "tags": ["family"]
+  },
+  {
+    "word": "兄",
+    "reading": "あに",
+    "romaji": "ani",
+    "translations": { "it": "(mio) fratello maggiore", "en": "(one's own) older brother" },
+    "tags": ["family"]
+  },
+  {
+    "word": "弟",
+    "reading": "おとうと",
+    "romaji": "otouto",
+    "translations": { "it": "(mio) fratello minore", "en": "(one's own) younger brother" },
+    "tags": ["family"]
+  },
+  {
+    "word": "姉",
+    "reading": "あね",
+    "romaji": "ane",
+    "translations": { "it": "(mia) sorella maggiore", "en": "(one's own) older sister" },
+    "tags": ["family"]
+  },
+  {
+    "word": "お姉さん",
+    "reading": "おねえさん",
+    "romaji": "oneesan",
+    "translations": { "it": "sorella maggiore (di altri)", "en": "older sister (someone else's)" },
+    "tags": ["family"]
+  },
+  {
+    "word": "妹",
+    "reading": "いもうと",
+    "romaji": "imouto",
+    "translations": { "it": "(mia) sorella minore", "en": "(one's own) younger sister" },
+    "tags": ["family"],
+    "notes": "La sorella minore di altri: 妹さん."
+  },
+  {
+    "word": "息子",
+    "reading": "むすこ",
+    "romaji": "musuko",
+    "translations": { "it": "(mio) figlio", "en": "(one's own) son" },
+    "tags": ["family"],
+    "notes": "Il figlio di altri, con cortesia: お子さん."
+  },
+  {
+    "word": "両親",
+    "reading": "りょうしん",
+    "romaji": "ryoushin",
+    "translations": { "it": "(i miei) genitori", "en": "(one's own) parents" },
+    "tags": ["family"],
+    "notes": "I genitori di altri, con cortesia: ご両親."
+  },
+  {
+    "word": "従兄弟",
+    "reading": "いとこ",
+    "romaji": "itoko",
+    "translations": { "it": "cugino", "en": "cousin" },
+    "tags": ["family"]
+  },
+  {
+    "word": "夫",
+    "reading": "おっと",
+    "romaji": "otto",
+    "translations": { "it": "(mio) marito", "en": "(one's own) husband" },
+    "tags": ["family"]
+  },
+  {
+    "word": "妻",
+    "reading": "つま",
+    "romaji": "tsuma",
+    "translations": { "it": "(mia) moglie", "en": "(one's own) wife" },
+    "tags": ["family"]
+  },
+  {
+    "word": "名前",
+    "reading": "なまえ",
+    "romaji": "namae",
+    "translations": { "it": "nome", "en": "name" },
+    "tags": ["introduction"]
+  },
+  {
+    "word": "〜と言います",
+    "reading": "〜といいます",
+    "romaji": "to iimasu",
+    "translations": { "it": "mi chiamo ~", "en": "my name is ~" },
+    "tags": ["introduction", "expression"],
+    "notes": "Presentarsi: 山田と言います = mi chiamo Yamada."
+  },
+  {
+    "word": "言います",
+    "reading": "いいます",
+    "romaji": "iimasu",
+    "translations": { "it": "dire", "en": "to say" },
+    "tags": ["verb", "introduction"]
+  }
+]

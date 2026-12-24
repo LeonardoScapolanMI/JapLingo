@@ -1,0 +1,492 @@
+[
+  {
+    "word": "朝",
+    "reading": "あさ",
+    "romaji": "asa",
+    "translations": { "it": "mattina", "en": "morning" },
+    "tags": ["time"]
+  },
+  {
+    "word": "午前",
+    "reading": "ごぜん",
+    "romaji": "gozen",
+    "translations": { "it": "mattina (a.m.)", "en": "morning, a.m." },
+    "tags": ["time"]
+  },
+  {
+    "word": "昼",
+    "reading": "ひる",
+    "romaji": "hiru",
+    "translations": { "it": "mezzogiorno", "en": "noon" },
+    "tags": ["time"]
+  },
+  {
+    "word": "午後",
+    "reading": "ごご",
+    "romaji": "gogo",
+    "translations": { "it": "pomeriggio", "en": "afternoon, p.m." },
+    "tags": ["time"]
+  },
+  {
+    "word": "晩",
+    "reading": "ばん",
+    "romaji": "ban",
+    "translations": { "it": "sera", "en": "evening" },
+    "tags": ["time"]
+  },
+  {
+    "word": "夜",
+    "reading": "よる",
+    "romaji": "yoru",
+    "translations": { "it": "notte", "en": "night" },
+    "tags": ["time"]
+  },
+  {
+    "word": "今夜",
+    "reading": "こんや",
+    "romaji": "konya",
+    "translations": { "it": "stanotte", "en": "tonight" },
+    "tags": ["time"]
+  },
+  {
+    "word": "今晩",
+    "reading": "こんばん",
+    "romaji": "konban",
+    "translations": { "it": "stasera", "en": "this evening" },
+    "tags": ["time"]
+  },
+  {
+    "word": "日",
+    "reading": "ひ",
+    "romaji": "hi",
+    "translations": { "it": "giorno", "en": "day" },
+    "tags": ["time"]
+  },
+  {
+    "word": "週末",
+    "reading": "しゅうまつ",
+    "romaji": "shuumatsu",
+    "translations": { "it": "fine settimana", "en": "weekend" },
+    "tags": ["time", "week"]
+  },
+  {
+    "word": "今週",
+    "reading": "こんしゅう",
+    "romaji": "konshuu",
+    "translations": { "it": "questa settimana", "en": "this week" },
+    "tags": ["time", "week"]
+  },
+  {
+    "word": "今週末",
+    "reading": "こんしゅうまつ",
+    "romaji": "konshuumatsu",
+    "translations": { "it": "questo fine settimana", "en": "this weekend" },
+    "tags": ["time", "week"]
+  },
+  {
+    "word": "一月",
+    "reading": "いちがつ",
+    "romaji": "ichigatsu",
+    "translations": { "it": "gennaio", "en": "January" },
+    "tags": ["time", "month"]
+  },
+  {
+    "word": "二月",
+    "reading": "にがつ",
+    "romaji": "nigatsu",
+    "translations": { "it": "febbraio", "en": "February" },
+    "tags": ["time", "month"]
+  },
+  {
+    "word": "三月",
+    "reading": "さんがつ",
+    "romaji": "sangatsu",
+    "translations": { "it": "marzo", "en": "March" },
+    "tags": ["time", "month"]
+  },
+  {
+    "word": "四月",
+    "reading": "しがつ",
+    "romaji": "shigatsu",
+    "translations": { "it": "aprile", "en": "April" },
+    "tags": ["time", "month"]
+  },
+  {
+    "word": "五月",
+    "reading": "ごがつ",
+    "romaji": "gogatsu",
+    "translations": { "it": "maggio", "en": "May" },
+    "tags": ["time", "month"]
+  },
+  {
+    "word": "六月",
+    "reading": "ろくがつ",
+    "romaji": "rokugatsu",
+    "translations": { "it": "giugno", "en": "June" },
+    "tags": ["time", "month"]
+  },
+  {
+    "word": "七月",
+    "reading": "しちがつ",
+    "romaji": "shichigatsu",
+    "translations": { "it": "luglio", "en": "July" },
+    "tags": ["time", "month"]
+  },
+  {
+    "word": "八月",
+    "reading": "はちがつ",
+    "romaji": "hachigatsu",
+    "translations": { "it": "agosto", "en": "August" },
+    "tags": ["time", "month"]
+  },
+  {
+    "word": "九月",
+    "reading": "くがつ",
+    "romaji": "kugatsu",
+    "translations": { "it": "settembre", "en": "September" },
+    "tags": ["time", "month"]
+  },
+  {
+    "word": "十月",
+    "reading": "じゅうがつ",
+    "romaji": "juugatsu",
+    "translations": { "it": "ottobre", "en": "October" },
+    "tags": ["time", "month"]
+  },
+  {
+    "word": "十一月",
+    "reading": "じゅういちがつ",
+    "romaji": "juuichigatsu",
+    "translations": { "it": "novembre", "en": "November" },
+    "tags": ["time", "month"]
+  },
+  {
+    "word": "十二月",
+    "reading": "じゅうにがつ",
+    "romaji": "juunigatsu",
+    "translations": { "it": "dicembre", "en": "December" },
+    "tags": ["time", "month"]
+  },
+  {
+    "word": "一日",
+    "reading": "ついたち",
+    "romaji": "tsuitachi",
+    "translations": { "it": "il primo del mese", "en": "the first of the month" },
+    "tags": ["time", "day-of-month"],
+    "notes": "Lettura speciale usata solo per le date."
+  },
+  {
+    "word": "二日",
+    "reading": "ふつか",
+    "romaji": "futsuka",
+    "translations": { "it": "il due del mese", "en": "the second of the month" },
+    "tags": ["time", "day-of-month"]
+  },
+  {
+    "word": "三日",
+    "reading": "みっか",
+    "romaji": "mikka",
+    "translations": { "it": "il tre del mese", "en": "the third of the month" },
+    "tags": ["time", "day-of-month"]
+  },
+  {
+    "word": "四日",
+    "reading": "よっか",
+    "romaji": "yokka",
+    "translations": { "it": "il quattro del mese", "en": "the fourth of the month" },
+    "tags": ["time", "day-of-month"]
+  },
+  {
+    "word": "五日",
+    "reading": "いつか",
+    "romaji": "itsuka",
+    "translations": { "it": "il cinque del mese", "en": "the fifth of the month" },
+    "tags": ["time", "day-of-month"]
+  },
+  {
+    "word": "六日",
+    "reading": "むいか",
+    "romaji": "muika",
+    "translations": { "it": "il sei del mese", "en": "the sixth of the month" },
+    "tags": ["time", "day-of-month"]
+  },
+  {
+    "word": "七日",
+    "reading": "なのか",
+    "romaji": "nanoka",
+    "translations": { "it": "il sette del mese", "en": "the seventh of the month" },
+    "tags": ["time", "day-of-month"]
+  },
+  {
+    "word": "八日",
+    "reading": "ようか",
+    "romaji": "youka",
+    "translations": { "it": "l'otto del mese", "en": "the eighth of the month" },
+    "tags": ["time", "day-of-month"]
+  },
+  {
+    "word": "九日",
+    "reading": "ここのか",
+    "romaji": "kokonoka",
+    "translations": { "it": "il nove del mese", "en": "the ninth of the month" },
+    "tags": ["time", "day-of-month"]
+  },
+  {
+    "word": "十日",
+    "reading": "とうか",
+    "romaji": "touka",
+    "translations": { "it": "il dieci del mese", "en": "the tenth of the month" },
+    "tags": ["time", "day-of-month"]
+  },
+  {
+    "word": "二十日",
+    "reading": "はつか",
+    "romaji": "hatsuka",
+    "translations": { "it": "il venti del mese", "en": "the twentieth of the month" },
+    "tags": ["time", "day-of-month"]
+  },
+  {
+    "word": "春",
+    "reading": "はる",
+    "romaji": "haru",
+    "translations": { "it": "primavera", "en": "spring" },
+    "tags": ["time", "season"]
+  },
+  {
+    "word": "夏",
+    "reading": "なつ",
+    "romaji": "natsu",
+    "translations": { "it": "estate", "en": "summer" },
+    "tags": ["time", "season"]
+  },
+  {
+    "word": "秋",
+    "reading": "あき",
+    "romaji": "aki",
+    "translations": { "it": "autunno", "en": "autumn" },
+    "tags": ["time", "season"]
+  },
+  {
+    "word": "冬",
+    "reading": "ふゆ",
+    "romaji": "fuyu",
+    "translations": { "it": "inverno", "en": "winter" },
+    "tags": ["time", "season"]
+  },
+  {
+    "word": "晴れ",
+    "reading": "はれ",
+    "romaji": "hare",
+    "translations": { "it": "sereno", "en": "clear weather" },
+    "tags": ["time", "weather"]
+  },
+  {
+    "word": "雨",
+    "reading": "あめ",
+    "romaji": "ame",
+    "translations": { "it": "pioggia", "en": "rain" },
+    "tags": ["time", "weather"]
+  },
+  {
+    "word": "雪",
+    "reading": "ゆき",
+    "romaji": "yuki",
+    "translations": { "it": "neve", "en": "snow" },
+    "tags": ["time", "weather"]
+  },
+  {
+    "word": "時",
+    "reading": "じ",
+    "romaji": "ji",
+    "translations": { "it": "ora (le ~)", "en": "o'clock" },
+    "tags": ["time", "counter"],
+    "notes": "Contatore per le ore: 三時 (sanji) = le tre."
+  },
+  {
+    "word": "時間",
+    "reading": "じかん",
+    "romaji": "jikan",
+    "translations": { "it": "tempo, durata in ore", "en": "time, hours" },
+    "tags": ["time"]
+  },
+  {
+    "word": "今",
+    "reading": "いま",
+    "romaji": "ima",
+    "translations": { "it": "adesso", "en": "now" },
+    "tags": ["time"]
+  },
+  {
+    "word": "半",
+    "reading": "はん",
+    "romaji": "han",
+    "translations": { "it": "e mezza", "en": "half (past)" },
+    "tags": ["time"],
+    "notes": "三時半 (sanji han) = le tre e mezza."
+  },
+  {
+    "word": "分",
+    "reading": "ふん",
+    "romaji": "fun",
+    "translations": { "it": "minuti", "en": "minutes" },
+    "tags": ["time", "counter"],
+    "notes": "La lettura varia: 五分, 十分."
+  },
+  {
+    "word": "今何時ですか",
+    "reading": "いまなんじですか",
+    "romaji": "ima nanji desu ka",
+    "translations": { "it": "che ore sono adesso?", "en": "what time is it now?" },
+    "tags": ["time", "question", "expression"]
+  },
+  {
+    "word": "ぐらい",
+    "reading": "ぐらい",
+    "romaji": "gurai",
+    "translations": { "it": "circa (quantità o tempo)", "en": "about, approximately" },
+    "tags": ["time", "expression"]
+  },
+  {
+    "word": "から",
+    "reading": "から",
+    "romaji": "kara",
+    "translations": { "it": "a partire da", "en": "from" },
+    "tags": ["time", "particle"],
+    "notes": "~から = a partire da ~."
+  },
+  {
+    "word": "まで",
+    "reading": "まで",
+    "romaji": "made",
+    "translations": { "it": "fino a", "en": "until" },
+    "tags": ["time", "particle"],
+    "notes": "~まで = fino a ~."
+  },
+  {
+    "word": "早く",
+    "reading": "はやく",
+    "romaji": "hayaku",
+    "translations": { "it": "presto; in fretta", "en": "early; quickly" },
+    "tags": ["time", "adverb"]
+  },
+  {
+    "word": "もうすぐ",
+    "reading": "もうすぐ",
+    "romaji": "mousugu",
+    "translations": { "it": "tra poco, molto presto", "en": "very soon" },
+    "tags": ["time"]
+  },
+  {
+    "word": "よく",
+    "reading": "よく",
+    "romaji": "yoku",
+    "translations": { "it": "spesso", "en": "often" },
+    "tags": ["time", "frequency"]
+  },
+  {
+    "word": "時々",
+    "reading": "ときどき",
+    "romaji": "tokidoki",
+    "translations": { "it": "ogni tanto", "en": "sometimes" },
+    "tags": ["time", "frequency"]
+  },
+  {
+    "word": "いつも",
+    "reading": "いつも",
+    "romaji": "itsumo",
+    "translations": { "it": "sempre", "en": "always" },
+    "tags": ["time", "frequency"]
+  },
+  {
+    "word": "頃",
+    "reading": "ごろ",
+    "romaji": "goro",
+    "translations": { "it": "verso le (ora)", "en": "around (a time)" },
+    "tags": ["time", "frequency"]
+  },
+  {
+    "word": "毎朝",
+    "reading": "まいあさ",
+    "romaji": "maiasa",
+    "translations": { "it": "ogni mattina", "en": "every morning" },
+    "tags": ["time", "frequency"]
+  },
+  {
+    "word": "毎晩",
+    "reading": "まいばん",
+    "romaji": "maiban",
+    "translations": { "it": "ogni sera", "en": "every evening" },
+    "tags": ["time", "frequency"]
+  },
+  {
+    "word": "毎日",
+    "reading": "まいにち",
+    "romaji": "mainichi",
+    "translations": { "it": "ogni giorno", "en": "every day" },
+    "tags": ["time", "frequency"]
+  },
+  {
+    "word": "毎週",
+    "reading": "まいしゅう",
+    "romaji": "maishuu",
+    "translations": { "it": "ogni settimana", "en": "every week" },
+    "tags": ["time", "frequency"]
+  },
+  {
+    "word": "毎月",
+    "reading": "まいつき",
+    "romaji": "maitsuki",
+    "translations": { "it": "ogni mese", "en": "every month" },
+    "tags": ["time", "frequency"]
+  },
+  {
+    "word": "毎年",
+    "reading": "まいねん",
+    "romaji": "mainen",
+    "translations": { "it": "ogni anno", "en": "every year" },
+    "tags": ["time", "frequency"],
+    "notes": "Anche まいとし (maitoshi)."
+  },
+  {
+    "word": "来週",
+    "reading": "らいしゅう",
+    "romaji": "raishuu",
+    "translations": { "it": "la prossima settimana", "en": "next week" },
+    "tags": ["time"]
+  },
+  {
+    "word": "来月",
+    "reading": "らいげつ",
+    "romaji": "raigetsu",
+    "translations": { "it": "il mese prossimo", "en": "next month" },
+    "tags": ["time"]
+  },
+  {
+    "word": "来年",
+    "reading": "らいねん",
+    "romaji": "rainen",
+    "translations": { "it": "l'anno prossimo", "en": "next year" },
+    "tags": ["time"]
+  },
+  {
+    "word": "誕生日",
+    "reading": "たんじょうび",
+    "romaji": "tanjoubi",
+    "translations": { "it": "compleanno", "en": "birthday" },
+    "tags": ["time", "date"]
+  },
+  {
+    "word": "今度",
+    "reading": "こんど",
+    "romaji": "kondo",
+    "translations": { "it": "la prossima volta", "en": "next time" },
+    "tags": ["time"]
+  },
+  {
+    "word": "休み",
+    "reading": "やすみ",
+    "romaji": "yasumi",
+    "translations": { "it": "riposo; giorno libero", "en": "rest; day off" },
+    "tags": ["time"]
+  }
+]

@@ -1,0 +1,570 @@
+[
+  {
+    "word": "お腹がすきました",
+    "reading": "おなかがすきました",
+    "romaji": "onaka ga sukimashita",
+    "translations": { "it": "ho fame", "en": "I'm hungry" },
+    "tags": ["food", "expression"],
+    "notes": "Letteralmente \"lo stomaco è diventato vuoto\"."
+  },
+  {
+    "word": "食べ物",
+    "reading": "たべもの",
+    "romaji": "tabemono",
+    "translations": { "it": "cibo", "en": "food" },
+    "tags": ["food"]
+  },
+  {
+    "word": "朝ご飯",
+    "reading": "あさごはん",
+    "romaji": "asagohan",
+    "translations": { "it": "colazione", "en": "breakfast" },
+    "tags": ["food", "meal"]
+  },
+  {
+    "word": "昼ご飯",
+    "reading": "ひるごはん",
+    "romaji": "hirugohan",
+    "translations": { "it": "pranzo", "en": "lunch" },
+    "tags": ["food", "meal"]
+  },
+  {
+    "word": "晩ご飯",
+    "reading": "ばんごはん",
+    "romaji": "bangohan",
+    "translations": { "it": "cena", "en": "dinner" },
+    "tags": ["food", "meal"]
+  },
+  {
+    "word": "ご飯",
+    "reading": "ごはん",
+    "romaji": "gohan",
+    "translations": { "it": "riso; pasto", "en": "rice; meal" },
+    "tags": ["food", "meal"]
+  },
+  {
+    "word": "弁当",
+    "reading": "べんとう",
+    "romaji": "bentou",
+    "translations": { "it": "pranzo al sacco", "en": "boxed lunch" },
+    "tags": ["food", "meal"]
+  },
+  {
+    "word": "定食",
+    "reading": "ていしょく",
+    "romaji": "teishoku",
+    "translations": { "it": "pasto completo (set)", "en": "set meal" },
+    "tags": ["food", "meal"]
+  },
+  {
+    "word": "昼休み",
+    "reading": "ひるやすみ",
+    "romaji": "hiruyasumi",
+    "translations": { "it": "pausa pranzo", "en": "lunch break" },
+    "tags": ["food", "meal", "time"]
+  },
+  {
+    "word": "寿司",
+    "reading": "すし",
+    "romaji": "sushi",
+    "translations": { "it": "sushi", "en": "sushi" },
+    "tags": ["food"]
+  },
+  {
+    "word": "水",
+    "reading": "みず",
+    "romaji": "mizu",
+    "translations": { "it": "acqua", "en": "water" },
+    "tags": ["food", "drink"]
+  },
+  {
+    "word": "お茶",
+    "reading": "おちゃ",
+    "romaji": "ocha",
+    "translations": { "it": "tè (verde)", "en": "green tea" },
+    "tags": ["food", "drink"]
+  },
+  {
+    "word": "ココア",
+    "reading": "ココア",
+    "romaji": "kokoa",
+    "translations": { "it": "cacao, cioccolata calda", "en": "cocoa, hot chocolate" },
+    "tags": ["food", "drink"]
+  },
+  {
+    "word": "カプチーノ",
+    "reading": "カプチーノ",
+    "romaji": "kapuchiino",
+    "translations": { "it": "cappuccino", "en": "cappuccino" },
+    "tags": ["food", "drink"]
+  },
+  {
+    "word": "うどん",
+    "reading": "うどん",
+    "romaji": "udon",
+    "translations": { "it": "udon", "en": "udon" },
+    "tags": ["food"]
+  },
+  {
+    "word": "ラーメン",
+    "reading": "ラーメン",
+    "romaji": "raamen",
+    "translations": { "it": "ramen", "en": "ramen" },
+    "tags": ["food"]
+  },
+  {
+    "word": "天ぷら",
+    "reading": "てんぷら",
+    "romaji": "tenpura",
+    "translations": { "it": "tenpura", "en": "tempura" },
+    "tags": ["food"]
+  },
+  {
+    "word": "パスタ",
+    "reading": "パスタ",
+    "romaji": "pasuta",
+    "translations": { "it": "pasta", "en": "pasta" },
+    "tags": ["food"]
+  },
+  {
+    "word": "ジュース",
+    "reading": "ジュース",
+    "romaji": "juusu",
+    "translations": { "it": "succo", "en": "juice" },
+    "tags": ["food", "drink"]
+  },
+  {
+    "word": "おにぎり",
+    "reading": "おにぎり",
+    "romaji": "onigiri",
+    "translations": { "it": "onigiri", "en": "rice ball" },
+    "tags": ["food"]
+  },
+  {
+    "word": "味噌汁",
+    "reading": "みそしる",
+    "romaji": "misoshiru",
+    "translations": { "it": "zuppa di miso", "en": "miso soup" },
+    "tags": ["food"]
+  },
+  {
+    "word": "そば",
+    "reading": "そば",
+    "romaji": "soba",
+    "translations": { "it": "soba", "en": "soba" },
+    "tags": ["food"]
+  },
+  {
+    "word": "アイスクリーム",
+    "reading": "アイスクリーム",
+    "romaji": "aisukuriimu",
+    "translations": { "it": "gelato", "en": "ice cream" },
+    "tags": ["food"]
+  },
+  {
+    "word": "紅茶",
+    "reading": "こうちゃ",
+    "romaji": "koucha",
+    "translations": { "it": "tè nero", "en": "black tea" },
+    "tags": ["food", "drink"]
+  },
+  {
+    "word": "アイスコーヒー",
+    "reading": "アイスコーヒー",
+    "romaji": "aisukoohii",
+    "translations": { "it": "caffè freddo", "en": "iced coffee" },
+    "tags": ["food", "drink"]
+  },
+  {
+    "word": "ケーキ",
+    "reading": "ケーキ",
+    "romaji": "keeki",
+    "translations": { "it": "torta", "en": "cake" },
+    "tags": ["food"]
+  },
+  {
+    "word": "チーズケーキ",
+    "reading": "チーズケーキ",
+    "romaji": "chiizukeeki",
+    "translations": { "it": "cheesecake", "en": "cheesecake" },
+    "tags": ["food"]
+  },
+  {
+    "word": "ドーナツ",
+    "reading": "ドーナツ",
+    "romaji": "doonatsu",
+    "translations": { "it": "ciambella", "en": "donut" },
+    "tags": ["food"]
+  },
+  {
+    "word": "パンケーキ",
+    "reading": "パンケーキ",
+    "romaji": "pankeeki",
+    "translations": { "it": "pancake", "en": "pancake" },
+    "tags": ["food"]
+  },
+  {
+    "word": "抹茶",
+    "reading": "まっちゃ",
+    "romaji": "matcha",
+    "translations": { "it": "matcha", "en": "matcha" },
+    "tags": ["food", "drink"]
+  },
+  {
+    "word": "カップケーキ",
+    "reading": "カップケーキ",
+    "romaji": "kappukeeki",
+    "translations": { "it": "cupcake", "en": "cupcake" },
+    "tags": ["food"]
+  },
+  {
+    "word": "クッキー",
+    "reading": "クッキー",
+    "romaji": "kukkii",
+    "translations": { "it": "biscotto", "en": "cookie" },
+    "tags": ["food"]
+  },
+  {
+    "word": "いちご",
+    "reading": "いちご",
+    "romaji": "ichigo",
+    "translations": { "it": "fragola", "en": "strawberry" },
+    "tags": ["food"]
+  },
+  {
+    "word": "チョコレート",
+    "reading": "チョコレート",
+    "romaji": "chokoreeto",
+    "translations": { "it": "cioccolato", "en": "chocolate" },
+    "tags": ["food"]
+  },
+  {
+    "word": "パイ",
+    "reading": "パイ",
+    "romaji": "pai",
+    "translations": { "it": "crostata, torta", "en": "pie" },
+    "tags": ["food"]
+  },
+  {
+    "word": "デザート",
+    "reading": "デザート",
+    "romaji": "dezaato",
+    "translations": { "it": "dessert", "en": "dessert" },
+    "tags": ["food"]
+  },
+  {
+    "word": "お菓子",
+    "reading": "おかし",
+    "romaji": "okashi",
+    "translations": { "it": "dolcetti, snack", "en": "snacks, sweets" },
+    "tags": ["food"]
+  },
+  {
+    "word": "ホットドッグ",
+    "reading": "ホットドッグ",
+    "romaji": "hottodoggu",
+    "translations": { "it": "hot dog", "en": "hot dog" },
+    "tags": ["food"]
+  },
+  {
+    "word": "ポップコーン",
+    "reading": "ポップコーン",
+    "romaji": "poppukoon",
+    "translations": { "it": "popcorn", "en": "popcorn" },
+    "tags": ["food"]
+  },
+  {
+    "word": "ステーキ",
+    "reading": "ステーキ",
+    "romaji": "suteeki",
+    "translations": { "it": "bistecca", "en": "steak" },
+    "tags": ["food"]
+  },
+  {
+    "word": "ワイン",
+    "reading": "ワイン",
+    "romaji": "wain",
+    "translations": { "it": "vino", "en": "wine" },
+    "tags": ["food", "drink"]
+  },
+  {
+    "word": "肉",
+    "reading": "にく",
+    "romaji": "niku",
+    "translations": { "it": "carne", "en": "meat" },
+    "tags": ["food"]
+  },
+  {
+    "word": "レシピ",
+    "reading": "レシピ",
+    "romaji": "reshipi",
+    "translations": { "it": "ricetta", "en": "recipe" },
+    "tags": ["food"]
+  },
+  {
+    "word": "卵",
+    "reading": "たまご",
+    "romaji": "tamago",
+    "translations": { "it": "uovo", "en": "egg" },
+    "tags": ["food"]
+  },
+  {
+    "word": "野菜",
+    "reading": "やさい",
+    "romaji": "yasai",
+    "translations": { "it": "verdura", "en": "vegetables" },
+    "tags": ["food"]
+  },
+  {
+    "word": "醤油",
+    "reading": "しょうゆ",
+    "romaji": "shouyu",
+    "translations": { "it": "salsa di soia", "en": "soy sauce" },
+    "tags": ["food"]
+  },
+  {
+    "word": "魚",
+    "reading": "さかな",
+    "romaji": "sakana",
+    "translations": { "it": "pesce", "en": "fish" },
+    "tags": ["food", "animal"]
+  },
+  {
+    "word": "豆腐",
+    "reading": "とうふ",
+    "romaji": "toufu",
+    "translations": { "it": "tofu", "en": "tofu" },
+    "tags": ["food"]
+  },
+  {
+    "word": "牛丼",
+    "reading": "ぎゅうどん",
+    "romaji": "gyuudon",
+    "translations": { "it": "gyudon", "en": "beef bowl" },
+    "tags": ["food"]
+  },
+  {
+    "word": "塩",
+    "reading": "しお",
+    "romaji": "shio",
+    "translations": { "it": "sale", "en": "salt" },
+    "tags": ["food"]
+  },
+  {
+    "word": "とんかつ",
+    "reading": "とんかつ",
+    "romaji": "tonkatsu",
+    "translations": { "it": "tonkatsu", "en": "pork cutlet" },
+    "tags": ["food"]
+  },
+  {
+    "word": "ソース",
+    "reading": "ソース",
+    "romaji": "soosu",
+    "translations": { "it": "salsa", "en": "sauce" },
+    "tags": ["food"]
+  },
+  {
+    "word": "生",
+    "reading": "なま",
+    "romaji": "nama",
+    "translations": { "it": "crudo", "en": "raw" },
+    "tags": ["food"]
+  },
+  {
+    "word": "豚肉",
+    "reading": "ぶたにく",
+    "romaji": "butaniku",
+    "translations": { "it": "carne di maiale", "en": "pork" },
+    "tags": ["food"]
+  },
+  {
+    "word": "ビール",
+    "reading": "ビール",
+    "romaji": "biiru",
+    "translations": { "it": "birra", "en": "beer" },
+    "tags": ["food", "drink"]
+  },
+  {
+    "word": "コーラ",
+    "reading": "コーラ",
+    "romaji": "koora",
+    "translations": { "it": "cola", "en": "cola" },
+    "tags": ["food", "drink"]
+  },
+  {
+    "word": "チャーハン",
+    "reading": "チャーハン",
+    "romaji": "chaahan",
+    "translations": { "it": "riso fritto", "en": "fried rice" },
+    "tags": ["food"]
+  },
+  {
+    "word": "フライドポテト",
+    "reading": "フライドポテト",
+    "romaji": "furaidopoteto",
+    "translations": { "it": "patatine fritte", "en": "french fries" },
+    "tags": ["food"]
+  },
+  {
+    "word": "フライドチキン",
+    "reading": "フライドチキン",
+    "romaji": "furaidochikin",
+    "translations": { "it": "pollo fritto", "en": "fried chicken" },
+    "tags": ["food"]
+  },
+  {
+    "word": "ポテトチップス",
+    "reading": "ポテトチップス",
+    "romaji": "potetochippusu",
+    "translations": { "it": "patatine in sacchetto", "en": "potato chips" },
+    "tags": ["food"]
+  },
+  {
+    "word": "チョコバナナ",
+    "reading": "チョコバナナ",
+    "romaji": "chokobanana",
+    "translations": { "it": "banana al cioccolato", "en": "chocolate banana" },
+    "tags": ["food"]
+  },
+  {
+    "word": "プロテインバー",
+    "reading": "プロテインバー",
+    "romaji": "puroteinbaa",
+    "translations": { "it": "barretta di proteine", "en": "protein bar" },
+    "tags": ["food"]
+  },
+  {
+    "word": "りんご",
+    "reading": "りんご",
+    "romaji": "ringo",
+    "translations": { "it": "mela", "en": "apple" },
+    "tags": ["food"]
+  },
+  {
+    "word": "ヨーグルト",
+    "reading": "ヨーグルト",
+    "romaji": "yooguruto",
+    "translations": { "it": "yogurt", "en": "yogurt" },
+    "tags": ["food"]
+  },
+  {
+    "word": "果物",
+    "reading": "くだもの",
+    "romaji": "kudamono",
+    "translations": { "it": "frutta", "en": "fruit" },
+    "tags": ["food"]
+  },
+  {
+    "word": "ブロッコリー",
+    "reading": "ブロッコリー",
+    "romaji": "burokkorii",
+    "translations": { "it": "broccoli", "en": "broccoli" },
+    "tags": ["food"]
+  },
+  {
+    "word": "スープ",
+    "reading": "スープ",
+    "romaji": "suupu",
+    "translations": { "it": "zuppa", "en": "soup" },
+    "tags": ["food"]
+  },
+  {
+    "word": "砂糖",
+    "reading": "さとう",
+    "romaji": "satou",
+    "translations": { "it": "zucchero", "en": "sugar" },
+    "tags": ["food"]
+  },
+  {
+    "word": "豆乳",
+    "reading": "とうにゅう",
+    "romaji": "tounyuu",
+    "translations": { "it": "latte di soia", "en": "soy milk" },
+    "tags": ["food", "drink"]
+  },
+  {
+    "word": "トースト",
+    "reading": "トースト",
+    "romaji": "toosuto",
+    "translations": { "it": "toast", "en": "toast" },
+    "tags": ["food"]
+  },
+  {
+    "word": "牛乳",
+    "reading": "ぎゅうにゅう",
+    "romaji": "gyuunyuu",
+    "translations": { "it": "latte (vaccino)", "en": "milk" },
+    "tags": ["food", "drink"]
+  },
+  {
+    "word": "ビーフシチュー",
+    "reading": "ビーフシチュー",
+    "romaji": "biifushichuu",
+    "translations": { "it": "stufato di manzo", "en": "beef stew" },
+    "tags": ["food"]
+  },
+  {
+    "word": "玉ねぎ",
+    "reading": "たまねぎ",
+    "romaji": "tamanegi",
+    "translations": { "it": "cipolla", "en": "onion" },
+    "tags": ["food"]
+  },
+  {
+    "word": "人参",
+    "reading": "にんじん",
+    "romaji": "ninjin",
+    "translations": { "it": "carota", "en": "carrot" },
+    "tags": ["food"]
+  },
+  {
+    "word": "じゃがいも",
+    "reading": "じゃがいも",
+    "romaji": "jagaimo",
+    "translations": { "it": "patata", "en": "potato" },
+    "tags": ["food"]
+  },
+  {
+    "word": "黒胡椒",
+    "reading": "くろこうしょう",
+    "romaji": "kurokoushou",
+    "translations": { "it": "pepe nero", "en": "black pepper" },
+    "tags": ["food"]
+  },
+  {
+    "word": "牛肉",
+    "reading": "ぎゅうにく",
+    "romaji": "gyuuniku",
+    "translations": { "it": "carne di manzo", "en": "beef" },
+    "tags": ["food"]
+  },
+  {
+    "word": "バター",
+    "reading": "バター",
+    "romaji": "bataa",
+    "translations": { "it": "burro", "en": "butter" },
+    "tags": ["food"]
+  },
+  {
+    "word": "小麦粉",
+    "reading": "こむぎこ",
+    "romaji": "komugiko",
+    "translations": { "it": "farina", "en": "flour" },
+    "tags": ["food"]
+  },
+  {
+    "word": "お酒",
+    "reading": "おさけ",
+    "romaji": "osake",
+    "translations": { "it": "alcol; sake", "en": "alcohol; sake" },
+    "tags": ["food", "drink"]
+  },
+  {
+    "word": "ファーストフード",
+    "reading": "ファーストフード",
+    "romaji": "faasutofuudo",
+    "translations": { "it": "fast food", "en": "fast food" },
+    "tags": ["food"]
+  }
+]

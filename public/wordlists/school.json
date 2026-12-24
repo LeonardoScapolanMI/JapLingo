@@ -1,0 +1,128 @@
+[
+  {
+    "word": "何年生",
+    "reading": "なんねんせい",
+    "romaji": "nannensei",
+    "translations": { "it": "di che anno (sei)?", "en": "what year (in school)?" },
+    "tags": ["school", "question"]
+  },
+  {
+    "word": "一年生",
+    "reading": "いちねんせい",
+    "romaji": "ichinensei",
+    "translations": { "it": "primo anno", "en": "first year" },
+    "tags": ["school"]
+  },
+  {
+    "word": "二年生",
+    "reading": "にねんせい",
+    "romaji": "ninensei",
+    "translations": { "it": "secondo anno", "en": "second year" },
+    "tags": ["school"]
+  },
+  {
+    "word": "三年生",
+    "reading": "さんねんせい",
+    "romaji": "sannensei",
+    "translations": { "it": "terzo anno", "en": "third year" },
+    "tags": ["school"]
+  },
+  {
+    "word": "四年生",
+    "reading": "よねんせい",
+    "romaji": "yonensei",
+    "translations": { "it": "quarto anno", "en": "fourth year" },
+    "tags": ["school"]
+  },
+  {
+    "word": "専攻",
+    "reading": "せんこう",
+    "romaji": "senkou",
+    "translations": { "it": "specializzazione", "en": "major (field of study)" },
+    "tags": ["school"]
+  },
+  {
+    "word": "数学",
+    "reading": "すうがく",
+    "romaji": "suugaku",
+    "translations": { "it": "matematica", "en": "math" },
+    "tags": ["school"]
+  },
+  {
+    "word": "ビジネス",
+    "reading": "ビジネス",
+    "romaji": "bijinesu",
+    "translations": { "it": "business", "en": "business" },
+    "tags": ["school", "work"]
+  },
+  {
+    "word": "キャンパス",
+    "reading": "キャンパス",
+    "romaji": "kyanpasu",
+    "translations": { "it": "campus", "en": "campus" },
+    "tags": ["school"]
+  },
+  {
+    "word": "寮",
+    "reading": "りょう",
+    "romaji": "ryou",
+    "translations": { "it": "dormitorio", "en": "dormitory" },
+    "tags": ["school"]
+  },
+  {
+    "word": "ルームメイト",
+    "reading": "ルームメイト",
+    "romaji": "ruumumeito",
+    "translations": { "it": "coinquilino", "en": "roommate" },
+    "tags": ["school", "people"]
+  },
+  {
+    "word": "授業",
+    "reading": "じゅぎょう",
+    "romaji": "jugyou",
+    "translations": { "it": "lezione (scolastica)", "en": "class, lesson" },
+    "tags": ["school"]
+  },
+  {
+    "word": "宿題",
+    "reading": "しゅくだい",
+    "romaji": "shukudai",
+    "translations": { "it": "compiti", "en": "homework" },
+    "tags": ["school"]
+  },
+  {
+    "word": "プロジェクト",
+    "reading": "プロジェクト",
+    "romaji": "purojekuto",
+    "translations": { "it": "progetto", "en": "project" },
+    "tags": ["school", "work"]
+  },
+  {
+    "word": "締め切り",
+    "reading": "しめきり",
+    "romaji": "shimekiri",
+    "translations": { "it": "scadenza", "en": "deadline" },
+    "tags": ["school", "work"]
+  },
+  {
+    "word": "テスト",
+    "reading": "テスト",
+    "romaji": "tesuto",
+    "translations": { "it": "verifica, esame", "en": "test, exam" },
+    "tags": ["school"]
+  },
+  {
+    "word": "ミーティング",
+    "reading": "ミーティング",
+    "romaji": "miitingu",
+    "translations": { "it": "riunione", "en": "meeting" },
+    "tags": ["work"]
+  },
+  {
+    "word": "オリエンテーション",
+    "reading": "オリエンテーション",
+    "romaji": "orienteeshon",
+    "translations": { "it": "orientamento (lavoro)", "en": "orientation" },
+    "tags": ["work"]
+  }
+]

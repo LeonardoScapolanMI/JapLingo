@@ -1,0 +1,478 @@
+[
+  {
+    "word": "音楽",
+    "reading": "おんがく",
+    "romaji": "ongaku",
+    "translations": { "it": "musica", "en": "music" },
+    "tags": ["hobby", "music"]
+  },
+  {
+    "word": "ケーポップ",
+    "reading": "ケーポップ",
+    "romaji": "keepoppu",
+    "translations": { "it": "K-pop", "en": "K-pop" },
+    "tags": ["hobby", "music"]
+  },
+  {
+    "word": "ジェーポップ",
+    "reading": "ジェーポップ",
+    "romaji": "jeepoppu",
+    "translations": { "it": "J-pop", "en": "J-pop" },
+    "tags": ["hobby", "music"]
+  },
+  {
+    "word": "ドラマ",
+    "reading": "ドラマ",
+    "romaji": "dorama",
+    "translations": { "it": "serie TV; dramma", "en": "TV drama; drama" },
+    "tags": ["hobby", "media", "genre"]
+  },
+  {
+    "word": "映画",
+    "reading": "えいが",
+    "romaji": "eiga",
+    "translations": { "it": "film", "en": "movie" },
+    "tags": ["hobby", "media"]
+  },
+  {
+    "word": "ゲーム",
+    "reading": "ゲーム",
+    "romaji": "geemu",
+    "translations": { "it": "gioco (videogame)", "en": "game" },
+    "tags": ["hobby"]
+  },
+  {
+    "word": "テレビ",
+    "reading": "テレビ",
+    "romaji": "terebi",
+    "translations": { "it": "televisione", "en": "TV" },
+    "tags": ["hobby", "media"]
+  },
+  {
+    "word": "ラジオ",
+    "reading": "ラジオ",
+    "romaji": "rajio",
+    "translations": { "it": "radio", "en": "radio" },
+    "tags": ["hobby", "media"]
+  },
+  {
+    "word": "メール",
+    "reading": "メール",
+    "romaji": "meeru",
+    "translations": { "it": "email", "en": "email" },
+    "tags": ["hobby", "technology"]
+  },
+  {
+    "word": "シャワー",
+    "reading": "シャワー",
+    "romaji": "shawaa",
+    "translations": { "it": "doccia", "en": "shower" },
+    "tags": ["hobby"]
+  },
+  {
+    "word": "動画",
+    "reading": "どうが",
+    "romaji": "douga",
+    "translations": { "it": "video", "en": "video" },
+    "tags": ["hobby", "media"]
+  },
+  {
+    "word": "コンサート",
+    "reading": "コンサート",
+    "romaji": "konsaato",
+    "translations": { "it": "concerto", "en": "concert" },
+    "tags": ["hobby", "music"]
+  },
+  {
+    "word": "エスエフ",
+    "reading": "エスエフ",
+    "romaji": "esuefu",
+    "translations": { "it": "fantascienza", "en": "sci-fi" },
+    "tags": ["hobby", "genre"]
+  },
+  {
+    "word": "アールピージー",
+    "reading": "アールピージー",
+    "romaji": "aaru pii jii",
+    "translations": { "it": "RPG", "en": "RPG" },
+    "tags": ["hobby", "genre"]
+  },
+  {
+    "word": "カードゲーム",
+    "reading": "カードゲーム",
+    "romaji": "kaadogeemu",
+    "translations": { "it": "giochi di carte", "en": "card game" },
+    "tags": ["hobby"]
+  },
+  {
+    "word": "話",
+    "reading": "はなし",
+    "romaji": "hanashi",
+    "translations": { "it": "storia, episodio, discorso", "en": "story, talk" },
+    "tags": ["hobby", "media"]
+  },
+  {
+    "word": "フィクション",
+    "reading": "フィクション",
+    "romaji": "fikushon",
+    "translations": { "it": "fiction", "en": "fiction" },
+    "tags": ["hobby", "genre"]
+  },
+  {
+    "word": "ノンフィクション",
+    "reading": "ノンフィクション",
+    "romaji": "nonfikushon",
+    "translations": { "it": "saggistica", "en": "nonfiction" },
+    "tags": ["hobby", "genre"]
+  },
+  {
+    "word": "アニソン",
+    "reading": "アニソン",
+    "romaji": "anison",
+    "translations": { "it": "canzoni degli anime", "en": "anime songs" },
+    "tags": ["hobby", "music"]
+  },
+  {
+    "word": "ポップス",
+    "reading": "ポップス",
+    "romaji": "poppusu",
+    "translations": { "it": "canzoni pop", "en": "pop music" },
+    "tags": ["hobby", "music"]
+  },
+  {
+    "word": "アルバム",
+    "reading": "アルバム",
+    "romaji": "arubamu",
+    "translations": { "it": "album", "en": "album" },
+    "tags": ["hobby", "music"]
+  },
+  {
+    "word": "パズル",
+    "reading": "パズル",
+    "romaji": "pazuru",
+    "translations": { "it": "puzzle", "en": "puzzle" },
+    "tags": ["hobby"]
+  },
+  {
+    "word": "イベント",
+    "reading": "イベント",
+    "romaji": "ibento",
+    "translations": { "it": "evento", "en": "event" },
+    "tags": ["hobby"]
+  },
+  {
+    "word": "花火",
+    "reading": "はなび",
+    "romaji": "hanabi",
+    "translations": { "it": "fuochi d'artificio", "en": "fireworks" },
+    "tags": ["hobby", "festival"]
+  },
+  {
+    "word": "花火大会",
+    "reading": "はなびたいかい",
+    "romaji": "hanabitaikai",
+    "translations": { "it": "festival dei fuochi d'artificio", "en": "fireworks festival" },
+    "tags": ["hobby", "festival"]
+  },
+  {
+    "word": "お祭り",
+    "reading": "おまつり",
+    "romaji": "omatsuri",
+    "translations": { "it": "festa, festival", "en": "festival" },
+    "tags": ["hobby", "festival"]
+  },
+  {
+    "word": "ダンス",
+    "reading": "ダンス",
+    "romaji": "dansu",
+    "translations": { "it": "danza", "en": "dance" },
+    "tags": ["hobby"]
+  },
+  {
+    "word": "コンテスト",
+    "reading": "コンテスト",
+    "romaji": "kontesuto",
+    "translations": { "it": "gara, concorso", "en": "contest" },
+    "tags": ["hobby"]
+  },
+  {
+    "word": "ハロウィン",
+    "reading": "ハロウィン",
+    "romaji": "harowin",
+    "translations": { "it": "Halloween", "en": "Halloween" },
+    "tags": ["hobby", "festival"]
+  },
+  {
+    "word": "パーティー",
+    "reading": "パーティー",
+    "romaji": "paatii",
+    "translations": { "it": "festa (party)", "en": "party" },
+    "tags": ["hobby", "festival"]
+  },
+  {
+    "word": "パレード",
+    "reading": "パレード",
+    "romaji": "pareedo",
+    "translations": { "it": "parata", "en": "parade" },
+    "tags": ["hobby", "festival"]
+  },
+  {
+    "word": "クリスマス",
+    "reading": "クリスマス",
+    "romaji": "kurisumasu",
+    "translations": { "it": "Natale", "en": "Christmas" },
+    "tags": ["hobby", "festival"]
+  },
+  {
+    "word": "大晦日",
+    "reading": "おおみそか",
+    "romaji": "oomisoka",
+    "translations": { "it": "notte di San Silvestro", "en": "New Year's Eve" },
+    "tags": ["hobby", "festival"]
+  },
+  {
+    "word": "サークル",
+    "reading": "サークル",
+    "romaji": "saakuru",
+    "translations": { "it": "circolo (universitario)", "en": "club, circle" },
+    "tags": ["hobby", "school"]
+  },
+  {
+    "word": "ボランティア",
+    "reading": "ボランティア",
+    "romaji": "borantia",
+    "translations": { "it": "volontariato", "en": "volunteering" },
+    "tags": ["hobby"]
+  },
+  {
+    "word": "バレエ",
+    "reading": "バレエ",
+    "romaji": "baree",
+    "translations": { "it": "balletto", "en": "ballet" },
+    "tags": ["hobby"]
+  },
+  {
+    "word": "パフォーマンス",
+    "reading": "パフォーマンス",
+    "romaji": "pafoomansu",
+    "translations": { "it": "performance", "en": "performance" },
+    "tags": ["hobby"]
+  },
+  {
+    "word": "レッスン",
+    "reading": "レッスン",
+    "romaji": "ressun",
+    "translations": { "it": "lezione (privata, di ballo o musica)", "en": "lesson" },
+    "tags": ["hobby", "school"]
+  },
+  {
+    "word": "ブログ",
+    "reading": "ブログ",
+    "romaji": "burogu",
+    "translations": { "it": "blog", "en": "blog" },
+    "tags": ["hobby", "media"]
+  },
+  {
+    "word": "記事",
+    "reading": "きじ",
+    "romaji": "kiji",
+    "translations": { "it": "articolo", "en": "article" },
+    "tags": ["hobby", "media"]
+  },
+  {
+    "word": "ミステリー",
+    "reading": "ミステリー",
+    "romaji": "misuterii",
+    "translations": { "it": "mystery (genere)", "en": "mystery (genre)" },
+    "tags": ["hobby", "genre"]
+  },
+  {
+    "word": "ホラー",
+    "reading": "ホラー",
+    "romaji": "horaa",
+    "translations": { "it": "horror", "en": "horror" },
+    "tags": ["hobby", "genre"]
+  },
+  {
+    "word": "アクション",
+    "reading": "アクション",
+    "romaji": "akushon",
+    "translations": { "it": "azione (genere)", "en": "action (genre)" },
+    "tags": ["hobby", "genre"]
+  },
+  {
+    "word": "コメディ",
+    "reading": "コメディ",
+    "romaji": "komedi",
+    "translations": { "it": "commedia", "en": "comedy" },
+    "tags": ["hobby", "genre"]
+  },
+  {
+    "word": "ドキュメンタリー",
+    "reading": "ドキュメンタリー",
+    "romaji": "dokyumentarii",
+    "translations": { "it": "documentario", "en": "documentary" },
+    "tags": ["hobby", "genre"]
+  },
+  {
+    "word": "スポーツ",
+    "reading": "スポーツ",
+    "romaji": "supootsu",
+    "translations": { "it": "sport", "en": "sports" },
+    "tags": ["sport"]
+  },
+  {
+    "word": "野球",
+    "reading": "やきゅう",
+    "romaji": "yakyuu",
+    "translations": { "it": "baseball", "en": "baseball" },
+    "tags": ["sport"]
+  },
+  {
+    "word": "バレーボール",
+    "reading": "バレーボール",
+    "romaji": "bareebooru",
+    "translations": { "it": "pallavolo", "en": "volleyball" },
+    "tags": ["sport"]
+  },
+  {
+    "word": "ヨガ",
+    "reading": "ヨガ",
+    "romaji": "yoga",
+    "translations": { "it": "yoga", "en": "yoga" },
+    "tags": ["sport"]
+  },
+  {
+    "word": "バスケットボール",
+    "reading": "バスケットボール",
+    "romaji": "basukettobooru",
+    "translations": { "it": "basket", "en": "basketball" },
+    "tags": ["sport"]
+  },
+  {
+    "word": "空手",
+    "reading": "からて",
+    "romaji": "karate",
+    "translations": { "it": "karate", "en": "karate" },
+    "tags": ["sport"]
+  },
+  {
+    "word": "テニス",
+    "reading": "テニス",
+    "romaji": "tenisu",
+    "translations": { "it": "tennis", "en": "tennis" },
+    "tags": ["sport"]
+  },
+  {
+    "word": "柔道",
+    "reading": "じゅうどう",
+    "romaji": "juudou",
+    "translations": { "it": "judo", "en": "judo" },
+    "tags": ["sport"]
+  },
+  {
+    "word": "バドミントン",
+    "reading": "バドミントン",
+    "romaji": "badominton",
+    "translations": { "it": "badminton", "en": "badminton" },
+    "tags": ["sport"]
+  },
+  {
+    "word": "試合",
+    "reading": "しあい",
+    "romaji": "shiai",
+    "translations": { "it": "partita", "en": "match, game" },
+    "tags": ["sport"]
+  },
+  {
+    "word": "練習",
+    "reading": "れんしゅう",
+    "romaji": "renshuu",
+    "translations": { "it": "allenamento", "en": "practice" },
+    "tags": ["sport"]
+  },
+  {
+    "word": "チームメイト",
+    "reading": "チームメイト",
+    "romaji": "chiimumeito",
+    "translations": { "it": "compagni di squadra", "en": "teammate" },
+    "tags": ["sport", "people"]
+  },
+  {
+    "word": "大会",
+    "reading": "たいかい",
+    "romaji": "taikai",
+    "translations": { "it": "torneo", "en": "tournament" },
+    "tags": ["sport"]
+  },
+  {
+    "word": "水泳",
+    "reading": "すいえい",
+    "romaji": "suiei",
+    "translations": { "it": "nuoto", "en": "swimming" },
+    "tags": ["sport"]
+  },
+  {
+    "word": "マラソン",
+    "reading": "マラソン",
+    "romaji": "marason",
+    "translations": { "it": "maratona", "en": "marathon" },
+    "tags": ["sport"]
+  },
+  {
+    "word": "運動",
+    "reading": "うんどう",
+    "romaji": "undou",
+    "translations": { "it": "esercizio fisico", "en": "exercise" },
+    "tags": ["sport"]
+  },
+  {
+    "word": "動物",
+    "reading": "どうぶつ",
+    "romaji": "doubutsu",
+    "translations": { "it": "animale", "en": "animal" },
+    "tags": ["animal"]
+  },
+  {
+    "word": "猫",
+    "reading": "ねこ",
+    "romaji": "neko",
+    "translations": { "it": "gatto", "en": "cat" },
+    "tags": ["animal"]
+  },
+  {
+    "word": "犬",
+    "reading": "いぬ",
+    "romaji": "inu",
+    "translations": { "it": "cane", "en": "dog" },
+    "tags": ["animal"]
+  },
+  {
+    "word": "ハムスター",
+    "reading": "ハムスター",
+    "romaji": "hamusutaa",
+    "translations": { "it": "criceto", "en": "hamster" },
+    "tags": ["animal"]
+  },
+  {
+    "word": "ライオン",
+    "reading": "ライオン",
+    "romaji": "raion",
+    "translations": { "it": "leone", "en": "lion" },
+    "tags": ["animal"]
+  },
+  {
+    "word": "デート",
+    "reading": "デート",
+    "romaji": "deeto",
+    "translations": { "it": "appuntamento (galante)", "en": "date" },
+    "tags": ["hobby"]
+  },
+  {
+    "word": "カウントダウン",
+    "reading": "カウントダウン",
+    "romaji": "kauntodaun",
+    "translations": { "it": "countdown", "en": "countdown" },
+    "tags": ["hobby", "festival"]
+  }
+]

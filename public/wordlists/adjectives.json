@@ -1,0 +1,430 @@
+[
+  {
+    "word": "とても",
+    "reading": "とても",
+    "romaji": "totemo",
+    "translations": { "it": "molto", "en": "very" },
+    "tags": ["adverb"]
+  },
+  {
+    "word": "ちょっと",
+    "reading": "ちょっと",
+    "romaji": "chotto",
+    "translations": { "it": "un po'", "en": "a little" },
+    "tags": ["adverb"]
+  },
+  {
+    "word": "ちゃんと",
+    "reading": "ちゃんと",
+    "romaji": "chanto",
+    "translations": { "it": "correttamente, come si deve", "en": "properly" },
+    "tags": ["adverb"]
+  },
+  {
+    "word": "綺麗",
+    "reading": "きれい",
+    "romaji": "kirei",
+    "translations": { "it": "bello; pulito", "en": "pretty; clean" },
+    "tags": ["adjective", "na-adjective"],
+    "notes": "Davanti a un nome prende な: 綺麗な町."
+  },
+  {
+    "word": "賑やか",
+    "reading": "にぎやか",
+    "romaji": "nigiyaka",
+    "translations": { "it": "vivace, animato", "en": "lively" },
+    "tags": ["adjective", "na-adjective"]
+  },
+  {
+    "word": "美味しい",
+    "reading": "おいしい",
+    "romaji": "oishii",
+    "translations": { "it": "delizioso", "en": "delicious" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "面白い",
+    "reading": "おもしろい",
+    "romaji": "omoshiroi",
+    "translations": { "it": "interessante; divertente", "en": "interesting; funny" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "静か",
+    "reading": "しずか",
+    "romaji": "shizuka",
+    "translations": { "it": "tranquillo", "en": "quiet" },
+    "tags": ["adjective", "na-adjective"]
+  },
+  {
+    "word": "明るい",
+    "reading": "あかるい",
+    "romaji": "akarui",
+    "translations": { "it": "allegro; luminoso", "en": "cheerful; bright" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "かっこいい",
+    "reading": "かっこいい",
+    "romaji": "kakkoii",
+    "translations": { "it": "cool, alla moda", "en": "cool, stylish" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "古い",
+    "reading": "ふるい",
+    "romaji": "furui",
+    "translations": { "it": "vecchio", "en": "old" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "新しい",
+    "reading": "あたらしい",
+    "romaji": "atarashii",
+    "translations": { "it": "nuovo", "en": "new" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "可愛い",
+    "reading": "かわいい",
+    "romaji": "kawaii",
+    "translations": { "it": "carino", "en": "cute" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "安い",
+    "reading": "やすい",
+    "romaji": "yasui",
+    "translations": { "it": "economico", "en": "cheap" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "高い",
+    "reading": "たかい",
+    "romaji": "takai",
+    "translations": { "it": "costoso; alto", "en": "expensive; tall" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "次",
+    "reading": "つぎ",
+    "romaji": "tsugi",
+    "translations": { "it": "prossimo", "en": "next" },
+    "tags": ["adjective"],
+    "notes": "Davanti a un nome prende の: 次 の."
+  },
+  {
+    "word": "速い",
+    "reading": "はやい",
+    "romaji": "hayai",
+    "translations": { "it": "veloce", "en": "fast" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "長い",
+    "reading": "ながい",
+    "romaji": "nagai",
+    "translations": { "it": "lungo", "en": "long" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "ロマンチック",
+    "reading": "ロマンチック",
+    "romaji": "romanchikku",
+    "translations": { "it": "romantico", "en": "romantic" },
+    "tags": ["adjective", "na-adjective"]
+  },
+  {
+    "word": "温かい",
+    "reading": "あたたかい",
+    "romaji": "atatakai",
+    "translations": { "it": "caldo (al tatto, gradevole)", "en": "warm" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "暑い",
+    "reading": "あつい",
+    "romaji": "atsui",
+    "translations": { "it": "caldo (clima)", "en": "hot (weather)" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "寒い",
+    "reading": "さむい",
+    "romaji": "samui",
+    "translations": { "it": "freddo (clima)", "en": "cold (weather)" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "甘い",
+    "reading": "あまい",
+    "romaji": "amai",
+    "translations": { "it": "dolce", "en": "sweet" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "いい",
+    "reading": "いい",
+    "romaji": "ii",
+    "translations": { "it": "buono; bello", "en": "good" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "広い",
+    "reading": "ひろい",
+    "romaji": "hiroi",
+    "translations": { "it": "spazioso, ampio", "en": "spacious" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "狭い",
+    "reading": "せまい",
+    "romaji": "semai",
+    "translations": { "it": "stretto, angusto", "en": "narrow, cramped" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "危ない",
+    "reading": "あぶない",
+    "romaji": "abunai",
+    "translations": { "it": "pericoloso", "en": "dangerous" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "悪い",
+    "reading": "わるい",
+    "romaji": "warui",
+    "translations": { "it": "cattivo", "en": "bad" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "有名",
+    "reading": "ゆうめい",
+    "romaji": "yuumei",
+    "translations": { "it": "famoso", "en": "famous" },
+    "tags": ["adjective", "na-adjective"]
+  },
+  {
+    "word": "人気",
+    "reading": "にんき",
+    "romaji": "ninki",
+    "translations": { "it": "popolare, gradito", "en": "popular" },
+    "tags": ["adjective", "na-adjective"],
+    "notes": "〜は人気があります = ~ è popolare. Diverso da 有名 (famoso, celebre)."
+  },
+  {
+    "word": "素敵",
+    "reading": "すてき",
+    "romaji": "suteki",
+    "translations": { "it": "bello, splendido", "en": "lovely, nice" },
+    "tags": ["adjective", "na-adjective"]
+  },
+  {
+    "word": "元気",
+    "reading": "げんき",
+    "romaji": "genki",
+    "translations": { "it": "sano, pieno di energia", "en": "healthy, energetic" },
+    "tags": ["adjective", "na-adjective"]
+  },
+  {
+    "word": "おしゃれ",
+    "reading": "おしゃれ",
+    "romaji": "oshare",
+    "translations": { "it": "elegante, alla moda", "en": "fashionable, stylish" },
+    "tags": ["adjective", "na-adjective"]
+  },
+  {
+    "word": "塩っぱい",
+    "reading": "しょっぱい",
+    "romaji": "shoppai",
+    "translations": { "it": "salato", "en": "salty" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "難しい",
+    "reading": "むずかしい",
+    "romaji": "muzukashii",
+    "translations": { "it": "difficile", "en": "difficult" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "健康的",
+    "reading": "けんこうてき",
+    "romaji": "kenkouteki",
+    "translations": { "it": "salutare", "en": "healthy" },
+    "tags": ["adjective", "na-adjective"]
+  },
+  {
+    "word": "あぶらっこい",
+    "reading": "あぶらっこい",
+    "romaji": "aburakkoi",
+    "translations": { "it": "unto", "en": "greasy, oily" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "優しい",
+    "reading": "やさしい",
+    "romaji": "yasashii",
+    "translations": { "it": "gentile", "en": "kind" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "易しい",
+    "reading": "やさしい",
+    "romaji": "yasashii",
+    "translations": { "it": "facile", "en": "easy" },
+    "tags": ["adjective", "i-adjective"],
+    "notes": "Stessa lettura di 優しい (gentile), ma kanji e significato diversi."
+  },
+  {
+    "word": "忙しい",
+    "reading": "いそがしい",
+    "romaji": "isogashii",
+    "translations": { "it": "occupato, indaffarato", "en": "busy" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "楽しい",
+    "reading": "たのしい",
+    "romaji": "tanoshii",
+    "translations": { "it": "divertente, piacevole", "en": "fun, enjoyable" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "大変",
+    "reading": "たいへん",
+    "romaji": "taihen",
+    "translations": { "it": "impegnativo; grave (situazione)", "en": "tough; serious" },
+    "tags": ["adjective", "na-adjective"]
+  },
+  {
+    "word": "ボロボロ",
+    "reading": "ボロボロ",
+    "romaji": "boroboro",
+    "translations": { "it": "logoro, a brandelli", "en": "worn-out, tattered" },
+    "tags": ["adjective"]
+  },
+  {
+    "word": "ふわふわ",
+    "reading": "ふわふわ",
+    "romaji": "fuwafuwa",
+    "translations": { "it": "soffice", "en": "fluffy" },
+    "tags": ["adjective"]
+  },
+  {
+    "word": "きらきら",
+    "reading": "きらきら",
+    "romaji": "kirakira",
+    "translations": { "it": "scintillante", "en": "sparkling" },
+    "tags": ["adjective"]
+  },
+  {
+    "word": "遅い",
+    "reading": "おそい",
+    "romaji": "osoi",
+    "translations": { "it": "tardi; lento", "en": "late; slow" },
+    "tags": ["adjective", "i-adjective"]
+  },
+  {
+    "word": "好き",
+    "reading": "すき",
+    "romaji": "suki",
+    "translations": { "it": "piacere, gradito", "en": "liked, favorite" },
+    "tags": ["adjective", "na-adjective", "expression"],
+    "notes": "~が好きです = mi piace ~."
+  },
+  {
+    "word": "大好き",
+    "reading": "だいすき",
+    "romaji": "daisuki",
+    "translations": { "it": "amare, adorare", "en": "to love (something)" },
+    "tags": ["adjective", "na-adjective", "expression"],
+    "notes": "~が大好きです = amo ~."
+  },
+  {
+    "word": "欲しい",
+    "reading": "ほしい",
+    "romaji": "hoshii",
+    "translations": { "it": "desiderare, volere (qualcosa)", "en": "to want (something)" },
+    "tags": ["adjective", "i-adjective", "expression"],
+    "notes": "~が欲しいです = voglio ~."
+  },
+  {
+    "word": "赤",
+    "reading": "あか",
+    "romaji": "aka",
+    "translations": { "it": "rosso", "en": "red" },
+    "tags": ["color"],
+    "notes": "Come aggettivo aggiungi い: 赤い (akai). Vale per la maggior parte dei colori."
+  },
+  {
+    "word": "白",
+    "reading": "しろ",
+    "romaji": "shiro",
+    "translations": { "it": "bianco", "en": "white" },
+    "tags": ["color"]
+  },
+  {
+    "word": "青",
+    "reading": "あお",
+    "romaji": "ao",
+    "translations": { "it": "blu", "en": "blue" },
+    "tags": ["color"]
+  },
+  {
+    "word": "黒",
+    "reading": "くろ",
+    "romaji": "kuro",
+    "translations": { "it": "nero", "en": "black" },
+    "tags": ["color"]
+  },
+  {
+    "word": "緑",
+    "reading": "みどり",
+    "romaji": "midori",
+    "translations": { "it": "verde", "en": "green" },
+    "tags": ["color"]
+  },
+  {
+    "word": "紫",
+    "reading": "むらさき",
+    "romaji": "murasaki",
+    "translations": { "it": "viola", "en": "purple" },
+    "tags": ["color"]
+  },
+  {
+    "word": "黄色",
+    "reading": "きいろ",
+    "romaji": "kiiro",
+    "translations": { "it": "giallo", "en": "yellow" },
+    "tags": ["color"]
+  },
+  {
+    "word": "茶色",
+    "reading": "ちゃいろ",
+    "romaji": "chairo",
+    "translations": { "it": "marrone", "en": "brown" },
+    "tags": ["color"]
+  },
+  {
+    "word": "ピンク",
+    "reading": "ピンク",
+    "romaji": "pinku",
+    "translations": { "it": "rosa", "en": "pink" },
+    "tags": ["color"]
+  },
+  {
+    "word": "オレンジ",
+    "reading": "オレンジ",
+    "romaji": "orenji",
+    "translations": { "it": "arancione; arancia", "en": "orange (color); orange (fruit)" },
+    "tags": ["color", "food"]
+  },
+  {
+    "word": "灰色",
+    "reading": "はいいろ",
+    "romaji": "haiiro",
+    "translations": { "it": "grigio", "en": "gray" },
+    "tags": ["color"]
+  }
+]

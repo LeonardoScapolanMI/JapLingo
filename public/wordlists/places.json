@@ -1,0 +1,612 @@
+[
+  {
+    "word": "ここ",
+    "reading": "ここ",
+    "romaji": "koko",
+    "translations": { "it": "qui", "en": "here" },
+    "tags": ["place", "position"]
+  },
+  {
+    "word": "そこ",
+    "reading": "そこ",
+    "romaji": "soko",
+    "translations": { "it": "lì", "en": "there" },
+    "tags": ["place", "position"]
+  },
+  {
+    "word": "あそこ",
+    "reading": "あそこ",
+    "romaji": "asoko",
+    "translations": { "it": "laggiù", "en": "over there" },
+    "tags": ["place", "position"]
+  },
+  {
+    "word": "どこ",
+    "reading": "どこ",
+    "romaji": "doko",
+    "translations": { "it": "dove", "en": "where" },
+    "tags": ["place", "question"]
+  },
+  {
+    "word": "近く",
+    "reading": "ちかく",
+    "romaji": "chikaku",
+    "translations": { "it": "nelle vicinanze", "en": "nearby" },
+    "tags": ["place", "position"]
+  },
+  {
+    "word": "遠い",
+    "reading": "とおい",
+    "romaji": "tooi",
+    "translations": { "it": "lontano", "en": "far" },
+    "tags": ["adjective", "position"]
+  },
+  {
+    "word": "地下",
+    "reading": "ちか",
+    "romaji": "chika",
+    "translations": { "it": "sotterraneo, seminterrato", "en": "underground, basement" },
+    "tags": ["place", "position"]
+  },
+  {
+    "word": "上",
+    "reading": "うえ",
+    "romaji": "ue",
+    "translations": { "it": "sopra", "en": "above, up" },
+    "tags": ["position"]
+  },
+  {
+    "word": "下",
+    "reading": "した",
+    "romaji": "shita",
+    "translations": { "it": "sotto", "en": "below, down" },
+    "tags": ["position"]
+  },
+  {
+    "word": "前",
+    "reading": "まえ",
+    "romaji": "mae",
+    "translations": { "it": "davanti", "en": "front" },
+    "tags": ["position"]
+  },
+  {
+    "word": "後ろ",
+    "reading": "うしろ",
+    "romaji": "ushiro",
+    "translations": { "it": "dietro", "en": "behind" },
+    "tags": ["position"]
+  },
+  {
+    "word": "隣",
+    "reading": "となり",
+    "romaji": "tonari",
+    "translations": { "it": "accanto", "en": "next to" },
+    "tags": ["position"]
+  },
+  {
+    "word": "中",
+    "reading": "なか",
+    "romaji": "naka",
+    "translations": { "it": "dentro", "en": "inside" },
+    "tags": ["position"]
+  },
+  {
+    "word": "奥",
+    "reading": "おく",
+    "romaji": "oku",
+    "translations": { "it": "in fondo", "en": "the back, inner part" },
+    "tags": ["position"]
+  },
+  {
+    "word": "左",
+    "reading": "ひだり",
+    "romaji": "hidari",
+    "translations": { "it": "sinistra", "en": "left" },
+    "tags": ["position"]
+  },
+  {
+    "word": "右",
+    "reading": "みぎ",
+    "romaji": "migi",
+    "translations": { "it": "destra", "en": "right" },
+    "tags": ["position"]
+  },
+  {
+    "word": "駅",
+    "reading": "えき",
+    "romaji": "eki",
+    "translations": { "it": "stazione", "en": "station" },
+    "tags": ["place"]
+  },
+  {
+    "word": "空港",
+    "reading": "くうこう",
+    "romaji": "kuukou",
+    "translations": { "it": "aeroporto", "en": "airport" },
+    "tags": ["place"]
+  },
+  {
+    "word": "店",
+    "reading": "みせ",
+    "romaji": "mise",
+    "translations": { "it": "negozio", "en": "shop" },
+    "tags": ["place"]
+  },
+  {
+    "word": "ホテル",
+    "reading": "ホテル",
+    "romaji": "hoteru",
+    "translations": { "it": "hotel", "en": "hotel" },
+    "tags": ["place"]
+  },
+  {
+    "word": "大学",
+    "reading": "だいがく",
+    "romaji": "daigaku",
+    "translations": { "it": "università", "en": "university" },
+    "tags": ["place", "school"]
+  },
+  {
+    "word": "コンビニ",
+    "reading": "コンビニ",
+    "romaji": "konbini",
+    "translations": { "it": "minimarket", "en": "convenience store" },
+    "tags": ["place"]
+  },
+  {
+    "word": "バス停",
+    "reading": "バスてい",
+    "romaji": "basutei",
+    "translations": { "it": "fermata del bus", "en": "bus stop" },
+    "tags": ["place", "transport"]
+  },
+  {
+    "word": "公園",
+    "reading": "こうえん",
+    "romaji": "kouen",
+    "translations": { "it": "parco", "en": "park" },
+    "tags": ["place"]
+  },
+  {
+    "word": "終点",
+    "reading": "しゅうてん",
+    "romaji": "shuuten",
+    "translations": { "it": "capolinea", "en": "last stop, terminus" },
+    "tags": ["place", "transport"]
+  },
+  {
+    "word": "海",
+    "reading": "うみ",
+    "romaji": "umi",
+    "translations": { "it": "mare", "en": "sea" },
+    "tags": ["place"]
+  },
+  {
+    "word": "プール",
+    "reading": "プール",
+    "romaji": "puuru",
+    "translations": { "it": "piscina", "en": "pool" },
+    "tags": ["place"]
+  },
+  {
+    "word": "温泉",
+    "reading": "おんせん",
+    "romaji": "onsen",
+    "translations": { "it": "terme", "en": "hot spring" },
+    "tags": ["place"]
+  },
+  {
+    "word": "レストラン",
+    "reading": "レストラン",
+    "romaji": "resutoran",
+    "translations": { "it": "ristorante", "en": "restaurant" },
+    "tags": ["place", "food"]
+  },
+  {
+    "word": "ケーキ屋",
+    "reading": "ケーキや",
+    "romaji": "keekiya",
+    "translations": { "it": "pasticceria", "en": "cake shop" },
+    "tags": ["place", "food"]
+  },
+  {
+    "word": "お手洗い",
+    "reading": "おてあらい",
+    "romaji": "otearai",
+    "translations": { "it": "bagno, toilette", "en": "restroom" },
+    "tags": ["place"]
+  },
+  {
+    "word": "カフェ",
+    "reading": "カフェ",
+    "romaji": "kafe",
+    "translations": { "it": "caffè", "en": "café" },
+    "tags": ["place", "food"]
+  },
+  {
+    "word": "出口",
+    "reading": "でぐち",
+    "romaji": "deguchi",
+    "translations": { "it": "uscita", "en": "exit" },
+    "tags": ["place"]
+  },
+  {
+    "word": "家",
+    "reading": "いえ",
+    "romaji": "ie",
+    "translations": { "it": "casa", "en": "house" },
+    "tags": ["place"]
+  },
+  {
+    "word": "アパート",
+    "reading": "アパート",
+    "romaji": "apaato",
+    "translations": { "it": "appartamento", "en": "apartment" },
+    "tags": ["place"]
+  },
+  {
+    "word": "キッチン",
+    "reading": "キッチン",
+    "romaji": "kicchin",
+    "translations": { "it": "cucina", "en": "kitchen" },
+    "tags": ["place"]
+  },
+  {
+    "word": "リビング",
+    "reading": "リビング",
+    "romaji": "ribingu",
+    "translations": { "it": "soggiorno", "en": "living room" },
+    "tags": ["place"]
+  },
+  {
+    "word": "お風呂",
+    "reading": "おふろ",
+    "romaji": "ofuro",
+    "translations": { "it": "bagno (vasca)", "en": "bath" },
+    "tags": ["place"]
+  },
+  {
+    "word": "病院",
+    "reading": "びょういん",
+    "romaji": "byouin",
+    "translations": { "it": "ospedale", "en": "hospital" },
+    "tags": ["place"]
+  },
+  {
+    "word": "所",
+    "reading": "ところ",
+    "romaji": "tokoro",
+    "translations": { "it": "posto", "en": "place" },
+    "tags": ["place"]
+  },
+  {
+    "word": "建物",
+    "reading": "たてもの",
+    "romaji": "tatemono",
+    "translations": { "it": "edificio", "en": "building" },
+    "tags": ["place"]
+  },
+  {
+    "word": "お寺",
+    "reading": "おてら",
+    "romaji": "otera",
+    "translations": { "it": "tempio buddista", "en": "Buddhist temple" },
+    "tags": ["place"]
+  },
+  {
+    "word": "ピザ屋",
+    "reading": "ピザや",
+    "romaji": "pizaya",
+    "translations": { "it": "pizzeria", "en": "pizzeria" },
+    "tags": ["place", "food"]
+  },
+  {
+    "word": "ラーメン屋",
+    "reading": "ラーメンや",
+    "romaji": "raamenya",
+    "translations": { "it": "negozio di ramen", "en": "ramen shop" },
+    "tags": ["place", "food"]
+  },
+  {
+    "word": "神社",
+    "reading": "じんじゃ",
+    "romaji": "jinja",
+    "translations": { "it": "santuario shintoista", "en": "Shinto shrine" },
+    "tags": ["place"]
+  },
+  {
+    "word": "山",
+    "reading": "やま",
+    "romaji": "yama",
+    "translations": { "it": "montagna", "en": "mountain" },
+    "tags": ["place"]
+  },
+  {
+    "word": "映画館",
+    "reading": "えいがかん",
+    "romaji": "eigakan",
+    "translations": { "it": "cinema", "en": "movie theater" },
+    "tags": ["place"]
+  },
+  {
+    "word": "美術館",
+    "reading": "びじゅつかん",
+    "romaji": "bijutsukan",
+    "translations": { "it": "museo (d'arte)", "en": "art museum" },
+    "tags": ["place"]
+  },
+  {
+    "word": "動物園",
+    "reading": "どうぶつえん",
+    "romaji": "doubutsuen",
+    "translations": { "it": "zoo", "en": "zoo" },
+    "tags": ["place"]
+  },
+  {
+    "word": "広場",
+    "reading": "ひろば",
+    "romaji": "hiroba",
+    "translations": { "it": "piazza", "en": "square" },
+    "tags": ["place"]
+  },
+  {
+    "word": "スーパー",
+    "reading": "スーパー",
+    "romaji": "suupaa",
+    "translations": { "it": "supermercato", "en": "supermarket" },
+    "tags": ["place"]
+  },
+  {
+    "word": "本屋",
+    "reading": "ほんや",
+    "romaji": "honya",
+    "translations": { "it": "libreria (negozio)", "en": "bookstore" },
+    "tags": ["place"]
+  },
+  {
+    "word": "コーナー",
+    "reading": "コーナー",
+    "romaji": "koonaa",
+    "translations": { "it": "angolo, reparto", "en": "corner, section" },
+    "tags": ["place", "shopping"]
+  },
+  {
+    "word": "受付",
+    "reading": "うけつけ",
+    "romaji": "uketsuke",
+    "translations": { "it": "reception", "en": "reception desk" },
+    "tags": ["place"]
+  },
+  {
+    "word": "食堂",
+    "reading": "しょくどう",
+    "romaji": "shokudou",
+    "translations": { "it": "mensa, tavola calda", "en": "cafeteria" },
+    "tags": ["place", "food"]
+  },
+  {
+    "word": "バー",
+    "reading": "バー",
+    "romaji": "baa",
+    "translations": { "it": "bar", "en": "bar" },
+    "tags": ["place"]
+  },
+  {
+    "word": "カラオケ",
+    "reading": "カラオケ",
+    "romaji": "karaoke",
+    "translations": { "it": "karaoke", "en": "karaoke" },
+    "tags": ["place", "hobby"]
+  },
+  {
+    "word": "道",
+    "reading": "みち",
+    "romaji": "michi",
+    "translations": { "it": "strada", "en": "road" },
+    "tags": ["place"]
+  },
+  {
+    "word": "途中で",
+    "reading": "とちゅうで",
+    "romaji": "tochuude",
+    "translations": { "it": "durante il tragitto", "en": "on the way" },
+    "tags": ["place", "expression"]
+  },
+  {
+    "word": "百円ショップ",
+    "reading": "ひゃくえんショップ",
+    "romaji": "hyakuen shoppu",
+    "translations": { "it": "negozio da cento yen", "en": "100-yen shop" },
+    "tags": ["place", "shopping"]
+  },
+  {
+    "word": "電気屋",
+    "reading": "でんきや",
+    "romaji": "denkiya",
+    "translations": { "it": "negozio di elettronica", "en": "electronics store" },
+    "tags": ["place", "shopping"]
+  },
+  {
+    "word": "コミュニティセンター",
+    "reading": "コミュニティセンター",
+    "romaji": "komyunitiisentaa",
+    "translations": { "it": "centro comunitario", "en": "community center" },
+    "tags": ["place"]
+  },
+  {
+    "word": "ジム",
+    "reading": "ジム",
+    "romaji": "jimu",
+    "translations": { "it": "palestra", "en": "gym" },
+    "tags": ["place", "sport"]
+  },
+  {
+    "word": "教室",
+    "reading": "きょうしつ",
+    "romaji": "kyoushitsu",
+    "translations": { "it": "aula", "en": "classroom" },
+    "tags": ["place", "school"]
+  },
+  {
+    "word": "ショッピングセンター",
+    "reading": "ショッピングセンター",
+    "romaji": "shoppingusentaa",
+    "translations": { "it": "centro commerciale", "en": "shopping mall" },
+    "tags": ["place", "shopping"]
+  },
+  {
+    "word": "ロビー",
+    "reading": "ロビー",
+    "romaji": "robii",
+    "translations": { "it": "lobby", "en": "lobby" },
+    "tags": ["place"]
+  },
+  {
+    "word": "部屋",
+    "reading": "へや",
+    "romaji": "heya",
+    "translations": { "it": "stanza", "en": "room" },
+    "tags": ["place"]
+  },
+  {
+    "word": "スパ",
+    "reading": "スパ",
+    "romaji": "supa",
+    "translations": { "it": "spa", "en": "spa" },
+    "tags": ["place"]
+  },
+  {
+    "word": "入口",
+    "reading": "いりぐち",
+    "romaji": "iriguchi",
+    "translations": { "it": "ingresso", "en": "entrance" },
+    "tags": ["place"]
+  },
+  {
+    "word": "パン屋",
+    "reading": "パンや",
+    "romaji": "panya",
+    "translations": { "it": "panificio", "en": "bakery" },
+    "tags": ["place", "food"]
+  },
+  {
+    "word": "西口",
+    "reading": "にしぐち",
+    "romaji": "nishiguchi",
+    "translations": { "it": "uscita ovest", "en": "west exit" },
+    "tags": ["place"]
+  },
+  {
+    "word": "駐車場",
+    "reading": "ちゅうしゃじょう",
+    "romaji": "chuushajou",
+    "translations": { "it": "parcheggio", "en": "parking lot" },
+    "tags": ["place"]
+  },
+  {
+    "word": "診察室",
+    "reading": "しんさつしつ",
+    "romaji": "shinsatsushitsu",
+    "translations": { "it": "sala visite", "en": "examination room" },
+    "tags": ["place"]
+  },
+  {
+    "word": "電車",
+    "reading": "でんしゃ",
+    "romaji": "densha",
+    "translations": { "it": "treno", "en": "train" },
+    "tags": ["transport"]
+  },
+  {
+    "word": "バス",
+    "reading": "バス",
+    "romaji": "basu",
+    "translations": { "it": "autobus", "en": "bus" },
+    "tags": ["transport"]
+  },
+  {
+    "word": "タクシー",
+    "reading": "タクシー",
+    "romaji": "takushii",
+    "translations": { "it": "taxi", "en": "taxi" },
+    "tags": ["transport"]
+  },
+  {
+    "word": "飛行機",
+    "reading": "ひこうき",
+    "romaji": "hikouki",
+    "translations": { "it": "aereo", "en": "airplane" },
+    "tags": ["transport"]
+  },
+  {
+    "word": "ホーム",
+    "reading": "ホーム",
+    "romaji": "hoomu",
+    "translations": { "it": "banchina", "en": "(train) platform" },
+    "tags": ["transport"]
+  },
+  {
+    "word": "改札",
+    "reading": "かいさつ",
+    "romaji": "kaisatsu",
+    "translations": { "it": "tornello", "en": "ticket gate" },
+    "tags": ["transport"]
+  },
+  {
+    "word": "乗り換え",
+    "reading": "のりかえ",
+    "romaji": "norikae",
+    "translations": { "it": "cambio, coincidenza", "en": "transfer (trains)" },
+    "tags": ["transport"]
+  },
+  {
+    "word": "救急車",
+    "reading": "きゅうきゅうしゃ",
+    "romaji": "kyuukyuusha",
+    "translations": { "it": "ambulanza", "en": "ambulance" },
+    "tags": ["transport"]
+  },
+  {
+    "word": "バスターミナル",
+    "reading": "バスターミナル",
+    "romaji": "basutaaminaru",
+    "translations": { "it": "terminal dei bus", "en": "bus terminal" },
+    "tags": ["transport"]
+  },
+  {
+    "word": "チェックイン",
+    "reading": "チェックイン",
+    "romaji": "chekkuin",
+    "translations": { "it": "check-in", "en": "check-in" },
+    "tags": ["travel"]
+  },
+  {
+    "word": "チェックアウト",
+    "reading": "チェックアウト",
+    "romaji": "chekkuauto",
+    "translations": { "it": "check-out", "en": "check-out" },
+    "tags": ["travel"]
+  },
+  {
+    "word": "予約",
+    "reading": "よやく",
+    "romaji": "yoyaku",
+    "translations": { "it": "prenotazione", "en": "reservation" },
+    "tags": ["travel"],
+    "notes": "Fare una prenotazione: 予約を入れます o 予約を取ります."
+  },
+  {
+    "word": "観光",
+    "reading": "かんこう",
+    "romaji": "kankou",
+    "translations": { "it": "turismo", "en": "sightseeing" },
+    "tags": ["travel"]
+  },
+  {
+    "word": "旅行",
+    "reading": "りょこう",
+    "romaji": "ryokou",
+    "translations": { "it": "viaggio", "en": "trip, travel" },
+    "tags": ["travel"]
+  }
+]

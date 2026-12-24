@@ -1,0 +1,422 @@
+[
+  {
+    "word": "〜ます",
+    "reading": "〜ます",
+    "romaji": "masu",
+    "translations": { "it": "forma cortese presente/futuro del verbo", "en": "polite present/future verb form" },
+    "tags": ["verb", "grammar"],
+    "notes": "Es. 食べます = mangio/mangerò."
+  },
+  {
+    "word": "〜ません",
+    "reading": "〜ません",
+    "romaji": "masen",
+    "translations": { "it": "negazione cortese", "en": "polite negative" },
+    "tags": ["verb", "grammar"],
+    "notes": "Es. 食べません = non mangio."
+  },
+  {
+    "word": "〜ましょう",
+    "reading": "〜ましょう",
+    "romaji": "mashou",
+    "translations": { "it": "\"andiamo!\", facciamo ~ (volitivo cortese)", "en": "let's (polite volitional)" },
+    "tags": ["verb", "grammar"],
+    "notes": "Es. 行きましょう = andiamo!"
+  },
+  {
+    "word": "します",
+    "reading": "します",
+    "romaji": "shimasu",
+    "translations": { "it": "fare", "en": "to do" },
+    "tags": ["verb"],
+    "notes": "\"Giocare a uno sport\" = スポーツをします."
+  },
+  {
+    "word": "遊びます",
+    "reading": "あそびます",
+    "romaji": "asobimasu",
+    "translations": { "it": "giocare; passare il tempo insieme", "en": "to play; to hang out" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "食べます",
+    "reading": "たべます",
+    "romaji": "tabemasu",
+    "translations": { "it": "mangiare", "en": "to eat" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "飲みます",
+    "reading": "のみます",
+    "romaji": "nomimasu",
+    "translations": { "it": "bere", "en": "to drink" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "聞きます",
+    "reading": "ききます",
+    "romaji": "kikimasu",
+    "translations": { "it": "ascoltare; chiedere", "en": "to listen; to ask" },
+    "tags": ["verb"],
+    "notes": "Chiedere a qualcuno: ~に聞きます."
+  },
+  {
+    "word": "見ます",
+    "reading": "みます",
+    "romaji": "mimasu",
+    "translations": { "it": "guardare", "en": "to watch, to look" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "起きます",
+    "reading": "おきます",
+    "romaji": "okimasu",
+    "translations": { "it": "svegliarsi; alzarsi", "en": "to wake up, to get up" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "作ります",
+    "reading": "つくります",
+    "romaji": "tsukurimasu",
+    "translations": { "it": "preparare, fare", "en": "to make" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "買います",
+    "reading": "かいます",
+    "romaji": "kaimasu",
+    "translations": { "it": "comprare", "en": "to buy" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "寝ます",
+    "reading": "ねます",
+    "romaji": "nemasu",
+    "translations": { "it": "dormire", "en": "to sleep" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "浴びます",
+    "reading": "あびます",
+    "romaji": "abimasu",
+    "translations": { "it": "bagnarsi; fare la doccia", "en": "to bathe (in); to take (a shower)" },
+    "tags": ["verb"],
+    "notes": "Fare la doccia: シャワーを浴びます."
+  },
+  {
+    "word": "走ります",
+    "reading": "はしります",
+    "romaji": "hashirimasu",
+    "translations": { "it": "correre", "en": "to run" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "泳ぎます",
+    "reading": "およぎます",
+    "romaji": "oyogimasu",
+    "translations": { "it": "nuotare", "en": "to swim" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "出かけます",
+    "reading": "でかけます",
+    "romaji": "dekakemasu",
+    "translations": { "it": "uscire (di casa, per andare da qualche parte)", "en": "to go out" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "住んでいます",
+    "reading": "すんでいます",
+    "romaji": "sunde imasu",
+    "translations": { "it": "vivere (a ~)", "en": "to live (in)" },
+    "tags": ["verb"],
+    "notes": "Vivere a Tokyo: 東京に住んでいます."
+  },
+  {
+    "word": "行きます",
+    "reading": "いきます",
+    "romaji": "ikimasu",
+    "translations": { "it": "andare (a ~)", "en": "to go" },
+    "tags": ["verb"],
+    "notes": "Andare a Kyoto: 京都に行きます."
+  },
+  {
+    "word": "着きます",
+    "reading": "つきます",
+    "romaji": "tsukimasu",
+    "translations": { "it": "arrivare", "en": "to arrive" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "かかります",
+    "reading": "かかります",
+    "romaji": "kakarimasu",
+    "translations": { "it": "richiedere (tempo, sforzo, denaro)", "en": "to take (time, effort, money)" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "話します",
+    "reading": "はなします",
+    "romaji": "hanashimasu",
+    "translations": { "it": "parlare", "en": "to speak" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "開けます",
+    "reading": "あけます",
+    "romaji": "akemasu",
+    "translations": { "it": "aprire", "en": "to open" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "引っ越します",
+    "reading": "ひっこします",
+    "romaji": "hikkoshimasu",
+    "translations": { "it": "trasferirsi (casa)", "en": "to move (house)" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "できます",
+    "reading": "できます",
+    "romaji": "dekimasu",
+    "translations": { "it": "potere, essere in grado di", "en": "to be able to, can" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "座ります",
+    "reading": "すわります",
+    "romaji": "suwarimasu",
+    "translations": { "it": "sedersi", "en": "to sit" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "休みます",
+    "reading": "やすみます",
+    "romaji": "yasumimasu",
+    "translations": { "it": "riposare", "en": "to rest" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "予約します",
+    "reading": "よやくします",
+    "romaji": "yoyakushimasu",
+    "translations": { "it": "prenotare", "en": "to reserve, to book" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "楽しみです",
+    "reading": "たのしみです",
+    "romaji": "tanoshimi desu",
+    "translations": { "it": "non vedo l'ora", "en": "looking forward to it" },
+    "tags": ["verb", "expression"]
+  },
+  {
+    "word": "会います",
+    "reading": "あいます",
+    "romaji": "aimasu",
+    "translations": { "it": "incontrare (qualcuno)", "en": "to meet (someone)" },
+    "tags": ["verb"],
+    "notes": "Incontrare un amico: 友達に会います. \"Incontriamoci!\" = 会いましょう."
+  },
+  {
+    "word": "取ります",
+    "reading": "とります",
+    "romaji": "torimasu",
+    "translations": { "it": "prendere; scattare (una foto)", "en": "to take" },
+    "tags": ["verb"],
+    "notes": "Scattare una foto: 写真を取ります."
+  },
+  {
+    "word": "帰ります",
+    "reading": "かえります",
+    "romaji": "kaerimasu",
+    "translations": { "it": "tornare (a casa)", "en": "to go back, to return home" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "使います",
+    "reading": "つかいます",
+    "romaji": "tsukaimasu",
+    "translations": { "it": "usare", "en": "to use" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "歌います",
+    "reading": "うたいます",
+    "romaji": "utaimasu",
+    "translations": { "it": "cantare", "en": "to sing" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "渡ります",
+    "reading": "わたります",
+    "romaji": "watarimasu",
+    "translations": { "it": "attraversare", "en": "to cross" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "切ります",
+    "reading": "きります",
+    "romaji": "kirimasu",
+    "translations": { "it": "tagliare", "en": "to cut" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "出ます",
+    "reading": "でます",
+    "romaji": "demasu",
+    "translations": { "it": "uscire; partecipare (a ~)", "en": "to leave; to attend" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "終わります",
+    "reading": "おわります",
+    "romaji": "owarimasu",
+    "translations": { "it": "finire", "en": "to finish, to end" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "踊ります",
+    "reading": "おどります",
+    "romaji": "odorimasu",
+    "translations": { "it": "ballare", "en": "to dance" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "始まります",
+    "reading": "はじまります",
+    "romaji": "hajimarimasu",
+    "translations": { "it": "iniziare", "en": "to begin" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "書きます",
+    "reading": "かきます",
+    "romaji": "kakimasu",
+    "translations": { "it": "scrivere", "en": "to write" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "上がります",
+    "reading": "あがります",
+    "romaji": "agarimasu",
+    "translations": { "it": "salire", "en": "to go up" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "止まります",
+    "reading": "とまります",
+    "romaji": "tomarimasu",
+    "translations": { "it": "fermarsi", "en": "to stop" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "泊まります",
+    "reading": "とまります",
+    "romaji": "tomarimasu",
+    "translations": { "it": "alloggiare, pernottare", "en": "to stay (at a hotel)" },
+    "tags": ["verb", "travel"]
+  },
+  {
+    "word": "旅行します",
+    "reading": "りょこうします",
+    "romaji": "ryokoushimasu",
+    "translations": { "it": "viaggiare", "en": "to travel" },
+    "tags": ["verb", "travel"]
+  },
+  {
+    "word": "探します",
+    "reading": "さがします",
+    "romaji": "sagashimasu",
+    "translations": { "it": "cercare", "en": "to look for" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "乗ります",
+    "reading": "のります",
+    "romaji": "norimasu",
+    "translations": { "it": "prendere (un mezzo), salire su", "en": "to ride, to get on" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "います",
+    "reading": "います",
+    "romaji": "imasu",
+    "translations": { "it": "esserci (persone, animali)", "en": "to exist (animate)" },
+    "tags": ["verb"],
+    "notes": "~がいます = c'è ~ (persona o animale)."
+  },
+  {
+    "word": "あります",
+    "reading": "あります",
+    "romaji": "arimasu",
+    "translations": { "it": "esserci (cose, luoghi)", "en": "to exist (inanimate)" },
+    "tags": ["verb"],
+    "notes": "~があります = c'è ~ (cosa)."
+  },
+  {
+    "word": "ありません",
+    "reading": "ありません",
+    "romaji": "arimasen",
+    "translations": { "it": "non c'è", "en": "there isn't" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "送ります",
+    "reading": "おくります",
+    "romaji": "okurimasu",
+    "translations": { "it": "inviare, mandare", "en": "to send" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "遅れます",
+    "reading": "おくれます",
+    "romaji": "okuremasu",
+    "translations": { "it": "essere in ritardo", "en": "to be late" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "急ぎます",
+    "reading": "いそぎます",
+    "romaji": "isogimasu",
+    "translations": { "it": "affrettarsi, fare in fretta", "en": "to hurry" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "疲れます",
+    "reading": "つかれます",
+    "romaji": "tsukaremasu",
+    "translations": { "it": "essere stanco, stancarsi", "en": "to get tired" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "知っています",
+    "reading": "しっています",
+    "romaji": "shitte imasu",
+    "translations": { "it": "conoscere (una persona, un luogo)", "en": "to know" },
+    "tags": ["verb"]
+  },
+  {
+    "word": "入れます",
+    "reading": "いれます",
+    "romaji": "iremasu",
+    "translations": { "it": "mettere, inserire; prenotare", "en": "to put in; to make (a reservation)" },
+    "tags": ["verb"],
+    "notes": "Fare una prenotazione: 予約を入れます. Non confondere con いります (avere bisogno)."
+  },
+  {
+    "word": "いります",
+    "reading": "いります",
+    "romaji": "irimasu",
+    "translations": { "it": "avere bisogno, servire", "en": "to need" },
+    "tags": ["verb"],
+    "notes": "Non confondere con 入れます (iremasu, mettere)."
+  },
+  {
+    "word": "吸います",
+    "reading": "すいます",
+    "romaji": "suimasu",
+    "translations": { "it": "fumare; inalare", "en": "to smoke; to inhale" },
+    "tags": ["verb"]
+  }
+]

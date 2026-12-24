@@ -1,0 +1,296 @@
+[
+  {
+    "word": "ゼロ",
+    "reading": "ぜろ",
+    "romaji": "zero",
+    "translations": { "it": "zero", "en": "zero" },
+    "tags": ["number"],
+    "notes": "Anche 零 (rei), usato ad esempio nei numeri di telefono."
+  },
+  {
+    "word": "一",
+    "reading": "いち",
+    "romaji": "ichi",
+    "translations": { "it": "uno", "en": "one" },
+    "tags": ["number"]
+  },
+  {
+    "word": "二",
+    "reading": "に",
+    "romaji": "ni",
+    "translations": { "it": "due", "en": "two" },
+    "tags": ["number"]
+  },
+  {
+    "word": "三",
+    "reading": "さん",
+    "romaji": "san",
+    "translations": { "it": "tre", "en": "three" },
+    "tags": ["number"]
+  },
+  {
+    "word": "四",
+    "reading": "よん",
+    "romaji": "yon",
+    "translations": { "it": "quattro", "en": "four" },
+    "tags": ["number"],
+    "notes": "Anche し (shi)."
+  },
+  {
+    "word": "五",
+    "reading": "ご",
+    "romaji": "go",
+    "translations": { "it": "cinque", "en": "five" },
+    "tags": ["number"]
+  },
+  {
+    "word": "六",
+    "reading": "ろく",
+    "romaji": "roku",
+    "translations": { "it": "sei", "en": "six" },
+    "tags": ["number"]
+  },
+  {
+    "word": "七",
+    "reading": "しち",
+    "romaji": "shichi",
+    "translations": { "it": "sette", "en": "seven" },
+    "tags": ["number"],
+    "notes": "Anche なな (nana)."
+  },
+  {
+    "word": "八",
+    "reading": "はち",
+    "romaji": "hachi",
+    "translations": { "it": "otto", "en": "eight" },
+    "tags": ["number"]
+  },
+  {
+    "word": "九",
+    "reading": "きゅう",
+    "romaji": "kyuu",
+    "translations": { "it": "nove", "en": "nine" },
+    "tags": ["number"]
+  },
+  {
+    "word": "十",
+    "reading": "じゅう",
+    "romaji": "juu",
+    "translations": { "it": "dieci", "en": "ten" },
+    "tags": ["number"]
+  },
+  {
+    "word": "十一",
+    "reading": "じゅういち",
+    "romaji": "juuichi",
+    "translations": { "it": "undici", "en": "eleven" },
+    "tags": ["number"]
+  },
+  {
+    "word": "百",
+    "reading": "ひゃく",
+    "romaji": "hyaku",
+    "translations": { "it": "cento", "en": "hundred" },
+    "tags": ["number"]
+  },
+  {
+    "word": "千",
+    "reading": "せん",
+    "romaji": "sen",
+    "translations": { "it": "mille", "en": "thousand" },
+    "tags": ["number"]
+  },
+  {
+    "word": "八千",
+    "reading": "はっせん",
+    "romaji": "hassen",
+    "translations": { "it": "ottomila", "en": "eight thousand" },
+    "tags": ["number"]
+  },
+  {
+    "word": "万",
+    "reading": "まん",
+    "romaji": "man",
+    "translations": { "it": "diecimila", "en": "ten thousand" },
+    "tags": ["number"],
+    "notes": "Unità dei grandi numeri: 1万 = 10.000, i numeri si contano a scaglioni di 10.000."
+  },
+  {
+    "word": "一番",
+    "reading": "いちばん",
+    "romaji": "ichiban",
+    "translations": { "it": "il primo; il più", "en": "number one; the most" },
+    "tags": ["number", "expression"]
+  },
+  {
+    "word": "番号",
+    "reading": "ばんごう",
+    "romaji": "bangou",
+    "translations": { "it": "numero", "en": "number" },
+    "tags": ["number"]
+  },
+  {
+    "word": "電話番号",
+    "reading": "でんわばんごう",
+    "romaji": "denwabangou",
+    "translations": { "it": "numero di telefono", "en": "phone number" },
+    "tags": ["number"]
+  },
+  {
+    "word": "グラム",
+    "reading": "グラム",
+    "romaji": "guramu",
+    "translations": { "it": "grammo", "en": "gram" },
+    "tags": ["number", "unit"]
+  },
+  {
+    "word": "歳",
+    "reading": "さい",
+    "romaji": "sai",
+    "translations": { "it": "anni (di età)", "en": "years of age" },
+    "tags": ["counter", "age"],
+    "notes": "Contatore per l'età: 二十歳 (hatachi) = vent'anni."
+  },
+  {
+    "word": "いくつ",
+    "reading": "いくつ",
+    "romaji": "ikutsu",
+    "translations": { "it": "quanti?; quanti anni hai?", "en": "how many?; how old?" },
+    "tags": ["counter", "question"]
+  },
+  {
+    "word": "一つ",
+    "reading": "ひとつ",
+    "romaji": "hitotsu",
+    "translations": { "it": "una cosa", "en": "one thing" },
+    "tags": ["counter"]
+  },
+  {
+    "word": "二つ",
+    "reading": "ふたつ",
+    "romaji": "futatsu",
+    "translations": { "it": "due cose", "en": "two things" },
+    "tags": ["counter"]
+  },
+  {
+    "word": "三つ",
+    "reading": "みっつ",
+    "romaji": "mittsu",
+    "translations": { "it": "tre cose", "en": "three things" },
+    "tags": ["counter"]
+  },
+  {
+    "word": "四つ",
+    "reading": "よっつ",
+    "romaji": "yottsu",
+    "translations": { "it": "quattro cose", "en": "four things" },
+    "tags": ["counter"]
+  },
+  {
+    "word": "五つ",
+    "reading": "いつつ",
+    "romaji": "itsutsu",
+    "translations": { "it": "cinque cose", "en": "five things" },
+    "tags": ["counter"]
+  },
+  {
+    "word": "六つ",
+    "reading": "むっつ",
+    "romaji": "muttsu",
+    "translations": { "it": "sei cose", "en": "six things" },
+    "tags": ["counter"]
+  },
+  {
+    "word": "七つ",
+    "reading": "ななつ",
+    "romaji": "nanatsu",
+    "translations": { "it": "sette cose", "en": "seven things" },
+    "tags": ["counter"]
+  },
+  {
+    "word": "八つ",
+    "reading": "やっつ",
+    "romaji": "yattsu",
+    "translations": { "it": "otto cose", "en": "eight things" },
+    "tags": ["counter"]
+  },
+  {
+    "word": "九つ",
+    "reading": "ここのつ",
+    "romaji": "kokonotsu",
+    "translations": { "it": "nove cose", "en": "nine things" },
+    "tags": ["counter"]
+  },
+  {
+    "word": "とお",
+    "reading": "とお",
+    "romaji": "too",
+    "translations": { "it": "dieci cose", "en": "ten things" },
+    "tags": ["counter"]
+  },
+  {
+    "word": "一人",
+    "reading": "ひとり",
+    "romaji": "hitori",
+    "translations": { "it": "una persona", "en": "one person" },
+    "tags": ["counter", "people"]
+  },
+  {
+    "word": "二人",
+    "reading": "ふたり",
+    "romaji": "futari",
+    "translations": { "it": "due persone", "en": "two people" },
+    "tags": ["counter", "people"]
+  },
+  {
+    "word": "一匹",
+    "reading": "いっぴき",
+    "romaji": "ippiki",
+    "translations": { "it": "uno (piccoli animali)", "en": "one (small animal)" },
+    "tags": ["counter", "animal"],
+    "notes": "匹 (hiki) è il contatore dei piccoli animali (cani, gatti, pesci): 猫一匹 = un gatto."
+  },
+  {
+    "word": "二匹",
+    "reading": "にひき",
+    "romaji": "nihiki",
+    "translations": { "it": "due (piccoli animali)", "en": "two (small animals)" },
+    "tags": ["counter", "animal"]
+  },
+  {
+    "word": "何階",
+    "reading": "なんがい",
+    "romaji": "nangai",
+    "translations": { "it": "che piano?", "en": "which floor?" },
+    "tags": ["floor", "question"]
+  },
+  {
+    "word": "一階",
+    "reading": "いっかい",
+    "romaji": "ikkai",
+    "translations": { "it": "piano terra", "en": "first floor (ground level)" },
+    "tags": ["floor"],
+    "notes": "In Giappone (come negli USA) il 1階 è il piano terra: 二階 corrisponde al nostro primo piano."
+  },
+  {
+    "word": "二階",
+    "reading": "にかい",
+    "romaji": "nikai",
+    "translations": { "it": "primo piano", "en": "second floor" },
+    "tags": ["floor"]
+  },
+  {
+    "word": "三階",
+    "reading": "さんがい",
+    "romaji": "sangai",
+    "translations": { "it": "secondo piano", "en": "third floor" },
+    "tags": ["floor"]
+  },
+  {
+    "word": "四階",
+    "reading": "よんかい",
+    "romaji": "yonkai",
+    "translations": { "it": "terzo piano", "en": "fourth floor" },
+    "tags": ["floor"]
+  }
+]

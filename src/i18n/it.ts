@@ -63,5 +63,41 @@ export default {
     days: {
       name: 'Giorni della settimana',
     },
+    numbers: {
+      name: 'Numeri e contatori',
+    },
+    time: {
+      name: 'Tempo e date',
+    },
+    basics: {
+      name: 'Basi e saluti',
+    },
+    school: {
+      name: 'Scuola e lavoro',
+    },
+    verbs: {
+      name: 'Verbi',
+    },
+    adjectives: {
+      name: 'Aggettivi',
+    },
+    people: {
+      name: 'Persone e famiglia',
+    },
+    places: {
+      name: 'Luoghi e trasporti',
+    },
+    countries: {
+      name: 'Paesi e lingue',
+    },
+    hobbies: {
+      name: 'Passatempi e sport',
+    },
+    food: {
+      name: 'Cibo',
+    },
+    objects: {
+      name: 'Oggetti e vestiti',
+    },
   },
 } as const

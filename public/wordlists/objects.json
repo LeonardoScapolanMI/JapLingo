@@ -1,0 +1,611 @@
+[
+  {
+    "word": "物",
+    "reading": "もの",
+    "romaji": "mono",
+    "translations": { "it": "cose", "en": "things" },
+    "tags": ["object"]
+  },
+  {
+    "word": "財布",
+    "reading": "さいふ",
+    "romaji": "saifu",
+    "translations": { "it": "portafoglio", "en": "wallet" },
+    "tags": ["object"]
+  },
+  {
+    "word": "服",
+    "reading": "ふく",
+    "romaji": "fuku",
+    "translations": { "it": "vestiti", "en": "clothes" },
+    "tags": ["object", "clothes"]
+  },
+  {
+    "word": "傘",
+    "reading": "かさ",
+    "romaji": "kasa",
+    "translations": { "it": "ombrello", "en": "umbrella" },
+    "tags": ["object"]
+  },
+  {
+    "word": "コート",
+    "reading": "コート",
+    "romaji": "kooto",
+    "translations": { "it": "cappotto", "en": "coat" },
+    "tags": ["object", "clothes"]
+  },
+  {
+    "word": "地図",
+    "reading": "ちず",
+    "romaji": "chizu",
+    "translations": { "it": "mappa", "en": "map" },
+    "tags": ["object"]
+  },
+  {
+    "word": "チケット",
+    "reading": "チケット",
+    "romaji": "chiketto",
+    "translations": { "it": "biglietto", "en": "ticket" },
+    "tags": ["object"]
+  },
+  {
+    "word": "切符",
+    "reading": "きっぷ",
+    "romaji": "kippu",
+    "translations": { "it": "biglietto (treno)", "en": "train ticket" },
+    "tags": ["object", "transport"]
+  },
+  {
+    "word": "Tシャツ",
+    "reading": "ティーシャツ",
+    "romaji": "tiishatsu",
+    "translations": { "it": "maglietta", "en": "T-shirt" },
+    "tags": ["object", "clothes"]
+  },
+  {
+    "word": "帽子",
+    "reading": "ぼうし",
+    "romaji": "boushi",
+    "translations": { "it": "cappello", "en": "hat" },
+    "tags": ["object", "clothes"]
+  },
+  {
+    "word": "靴",
+    "reading": "くつ",
+    "romaji": "kutsu",
+    "translations": { "it": "scarpe", "en": "shoes" },
+    "tags": ["object", "clothes"]
+  },
+  {
+    "word": "スカート",
+    "reading": "スカート",
+    "romaji": "sukaato",
+    "translations": { "it": "gonna", "en": "skirt" },
+    "tags": ["object", "clothes"]
+  },
+  {
+    "word": "ネクタイ",
+    "reading": "ネクタイ",
+    "romaji": "nekutai",
+    "translations": { "it": "cravatta", "en": "necktie" },
+    "tags": ["object", "clothes"]
+  },
+  {
+    "word": "円",
+    "reading": "えん",
+    "romaji": "en",
+    "translations": { "it": "yen", "en": "yen" },
+    "tags": ["object", "number"]
+  },
+  {
+    "word": "ジャケット",
+    "reading": "ジャケット",
+    "romaji": "jaketto",
+    "translations": { "it": "giacca", "en": "jacket" },
+    "tags": ["object", "clothes"]
+  },
+  {
+    "word": "ATM",
+    "reading": "エーティーエム",
+    "romaji": "eetiiemu",
+    "translations": { "it": "ATM, bancomat", "en": "ATM" },
+    "tags": ["object"]
+  },
+  {
+    "word": "ゴミ箱",
+    "reading": "ゴミばこ",
+    "romaji": "gomibako",
+    "translations": { "it": "cestino (rifiuti)", "en": "trash bin" },
+    "tags": ["object"]
+  },
+  {
+    "word": "ワイファイ",
+    "reading": "ワイファイ",
+    "romaji": "waifai",
+    "translations": { "it": "Wi-Fi", "en": "Wi-Fi" },
+    "tags": ["object", "technology"]
+  },
+  {
+    "word": "エレベーター",
+    "reading": "エレベーター",
+    "romaji": "erebeetaa",
+    "translations": { "it": "ascensore", "en": "elevator" },
+    "tags": ["object"]
+  },
+  {
+    "word": "階段",
+    "reading": "かいだん",
+    "romaji": "kaidan",
+    "translations": { "it": "scala", "en": "stairs" },
+    "tags": ["object"]
+  },
+  {
+    "word": "コンセント",
+    "reading": "コンセント",
+    "romaji": "konsento",
+    "translations": { "it": "presa (elettrica)", "en": "outlet" },
+    "tags": ["object"]
+  },
+  {
+    "word": "電話",
+    "reading": "でんわ",
+    "romaji": "denwa",
+    "translations": { "it": "telefono", "en": "phone" },
+    "tags": ["object", "technology"]
+  },
+  {
+    "word": "コインロッカー",
+    "reading": "コインロッカー",
+    "romaji": "koinrokkaa",
+    "translations": { "it": "armadietto a monete", "en": "coin locker" },
+    "tags": ["object"]
+  },
+  {
+    "word": "自販機",
+    "reading": "じはんき",
+    "romaji": "jihanki",
+    "translations": { "it": "distributore automatico", "en": "vending machine" },
+    "tags": ["object"]
+  },
+  {
+    "word": "本棚",
+    "reading": "ほんだな",
+    "romaji": "hondana",
+    "translations": { "it": "libreria (scaffale)", "en": "bookshelf" },
+    "tags": ["object"]
+  },
+  {
+    "word": "棚",
+    "reading": "たな",
+    "romaji": "tana",
+    "translations": { "it": "scaffale, mensola", "en": "shelf" },
+    "tags": ["object"]
+  },
+  {
+    "word": "エアコン",
+    "reading": "エアコン",
+    "romaji": "eakon",
+    "translations": { "it": "aria condizionata", "en": "air conditioner" },
+    "tags": ["object"]
+  },
+  {
+    "word": "掃除機",
+    "reading": "そうじき",
+    "romaji": "soujiki",
+    "translations": { "it": "aspirapolvere", "en": "vacuum cleaner" },
+    "tags": ["object"]
+  },
+  {
+    "word": "ベッド",
+    "reading": "ベッド",
+    "romaji": "beddo",
+    "translations": { "it": "letto", "en": "bed" },
+    "tags": ["object"]
+  },
+  {
+    "word": "椅子",
+    "reading": "いす",
+    "romaji": "isu",
+    "translations": { "it": "sedia", "en": "chair" },
+    "tags": ["object"]
+  },
+  {
+    "word": "テーブル",
+    "reading": "テーブル",
+    "romaji": "teeburu",
+    "translations": { "it": "tavolo", "en": "table" },
+    "tags": ["object"]
+  },
+  {
+    "word": "電子レンジ",
+    "reading": "でんしレンジ",
+    "romaji": "denshirenji",
+    "translations": { "it": "forno a microonde", "en": "microwave" },
+    "tags": ["object"]
+  },
+  {
+    "word": "布団",
+    "reading": "ふとん",
+    "romaji": "futon",
+    "translations": { "it": "futon", "en": "futon" },
+    "tags": ["object"]
+  },
+  {
+    "word": "冷蔵庫",
+    "reading": "れいぞうこ",
+    "romaji": "reizouko",
+    "translations": { "it": "frigorifero", "en": "refrigerator" },
+    "tags": ["object"]
+  },
+  {
+    "word": "机",
+    "reading": "つくえ",
+    "romaji": "tsukue",
+    "translations": { "it": "scrivania", "en": "desk" },
+    "tags": ["object"]
+  },
+  {
+    "word": "洗濯機",
+    "reading": "せんたくき",
+    "romaji": "sentakuki",
+    "translations": { "it": "lavatrice", "en": "washing machine" },
+    "tags": ["object"]
+  },
+  {
+    "word": "花",
+    "reading": "はな",
+    "romaji": "hana",
+    "translations": { "it": "fiore", "en": "flower" },
+    "tags": ["object"]
+  },
+  {
+    "word": "お土産",
+    "reading": "おみやげ",
+    "romaji": "omiyage",
+    "translations": { "it": "souvenir", "en": "souvenir" },
+    "tags": ["object", "travel"]
+  },
+  {
+    "word": "プレゼント",
+    "reading": "プレゼント",
+    "romaji": "purezento",
+    "translations": { "it": "regalo", "en": "present" },
+    "tags": ["object"]
+  },
+  {
+    "word": "腕時計",
+    "reading": "うでどけい",
+    "romaji": "udedokei",
+    "translations": { "it": "orologio da polso", "en": "wristwatch" },
+    "tags": ["object"]
+  },
+  {
+    "word": "ネックレス",
+    "reading": "ネックレス",
+    "romaji": "nekkuresu",
+    "translations": { "it": "collana", "en": "necklace" },
+    "tags": ["object"]
+  },
+  {
+    "word": "ドレス",
+    "reading": "ドレス",
+    "romaji": "doresu",
+    "translations": { "it": "abito (donna)", "en": "dress" },
+    "tags": ["object", "clothes"]
+  },
+  {
+    "word": "スーツ",
+    "reading": "スーツ",
+    "romaji": "suutsu",
+    "translations": { "it": "abito (uomo)", "en": "suit" },
+    "tags": ["object", "clothes"]
+  },
+  {
+    "word": "ブラウス",
+    "reading": "ブラウス",
+    "romaji": "burausu",
+    "translations": { "it": "blusa", "en": "blouse" },
+    "tags": ["object", "clothes"]
+  },
+  {
+    "word": "スーツケース",
+    "reading": "スーツケース",
+    "romaji": "suutsukeesu",
+    "translations": { "it": "valigia", "en": "suitcase" },
+    "tags": ["object", "travel"]
+  },
+  {
+    "word": "絵",
+    "reading": "え",
+    "romaji": "e",
+    "translations": { "it": "immagine, disegno, quadro", "en": "picture, painting" },
+    "tags": ["object"]
+  },
+  {
+    "word": "写真",
+    "reading": "しゃしん",
+    "romaji": "shashin",
+    "translations": { "it": "fotografia", "en": "photo" },
+    "tags": ["object"]
+  },
+  {
+    "word": "DVD",
+    "reading": "ディーブイディー",
+    "romaji": "diibuidii",
+    "translations": { "it": "DVD", "en": "DVD" },
+    "tags": ["object", "media"]
+  },
+  {
+    "word": "CD",
+    "reading": "シーディー",
+    "romaji": "shiidii",
+    "translations": { "it": "CD", "en": "CD" },
+    "tags": ["object", "media"]
+  },
+  {
+    "word": "ポスター",
+    "reading": "ポスター",
+    "romaji": "posutaa",
+    "translations": { "it": "poster", "en": "poster" },
+    "tags": ["object"]
+  },
+  {
+    "word": "プリンター",
+    "reading": "プリンター",
+    "romaji": "purintaa",
+    "translations": { "it": "stampante", "en": "printer" },
+    "tags": ["object", "technology"]
+  },
+  {
+    "word": "パソコン",
+    "reading": "パソコン",
+    "romaji": "pasokon",
+    "translations": { "it": "computer", "en": "computer" },
+    "tags": ["object", "technology"]
+  },
+  {
+    "word": "プレゼン",
+    "reading": "プレゼン",
+    "romaji": "purezen",
+    "translations": { "it": "presentazione", "en": "presentation" },
+    "tags": ["object", "work"]
+  },
+  {
+    "word": "フォーク",
+    "reading": "フォーク",
+    "romaji": "fooku",
+    "translations": { "it": "forchetta", "en": "fork" },
+    "tags": ["object"]
+  },
+  {
+    "word": "カップ",
+    "reading": "カップ",
+    "romaji": "kappu",
+    "translations": { "it": "tazza", "en": "cup" },
+    "tags": ["object"]
+  },
+  {
+    "word": "おもちゃ",
+    "reading": "おもちゃ",
+    "romaji": "omocha",
+    "translations": { "it": "giocattolo", "en": "toy" },
+    "tags": ["object"]
+  },
+  {
+    "word": "ヘッドホン",
+    "reading": "ヘッドホン",
+    "romaji": "heddohon",
+    "translations": { "it": "cuffie", "en": "headphones" },
+    "tags": ["object", "technology"]
+  },
+  {
+    "word": "タブレット",
+    "reading": "タブレット",
+    "romaji": "taburetto",
+    "translations": { "it": "tablet", "en": "tablet" },
+    "tags": ["object", "technology"]
+  },
+  {
+    "word": "お皿",
+    "reading": "おさら",
+    "romaji": "osara",
+    "translations": { "it": "piatto", "en": "plate" },
+    "tags": ["object"]
+  },
+  {
+    "word": "ナイフ",
+    "reading": "ナイフ",
+    "romaji": "naifu",
+    "translations": { "it": "coltello", "en": "knife" },
+    "tags": ["object"]
+  },
+  {
+    "word": "太鼓",
+    "reading": "たいこ",
+    "romaji": "taiko",
+    "translations": { "it": "tamburo (taiko)", "en": "taiko drum" },
+    "tags": ["object", "music"]
+  },
+  {
+    "word": "イルミネーション",
+    "reading": "イルミネーション",
+    "romaji": "irumineeshon",
+    "translations": { "it": "decorazioni luminose", "en": "illuminations" },
+    "tags": ["object", "festival"]
+  },
+  {
+    "word": "ボードゲーム",
+    "reading": "ボードゲーム",
+    "romaji": "boodogeemu",
+    "translations": { "it": "gioco da tavolo", "en": "board game" },
+    "tags": ["object", "hobby"]
+  },
+  {
+    "word": "チェス",
+    "reading": "チェス",
+    "romaji": "chesu",
+    "translations": { "it": "scacchi", "en": "chess" },
+    "tags": ["object", "hobby"]
+  },
+  {
+    "word": "セーター",
+    "reading": "セーター",
+    "romaji": "seetaa",
+    "translations": { "it": "maglione", "en": "sweater" },
+    "tags": ["object", "clothes"]
+  },
+  {
+    "word": "靴下",
+    "reading": "くつした",
+    "romaji": "kutsushita",
+    "translations": { "it": "calzini", "en": "socks" },
+    "tags": ["object", "clothes"]
+  },
+  {
+    "word": "ジーンズ",
+    "reading": "ジーンズ",
+    "romaji": "jiinzu",
+    "translations": { "it": "jeans", "en": "jeans" },
+    "tags": ["object", "clothes"]
+  },
+  {
+    "word": "パーカー",
+    "reading": "パーカー",
+    "romaji": "paakaa",
+    "translations": { "it": "felpa con cappuccio", "en": "hoodie" },
+    "tags": ["object", "clothes"]
+  },
+  {
+    "word": "マフラー",
+    "reading": "マフラー",
+    "romaji": "mafuraa",
+    "translations": { "it": "sciarpa", "en": "scarf" },
+    "tags": ["object", "clothes"]
+  },
+  {
+    "word": "アクセサリー",
+    "reading": "アクセサリー",
+    "romaji": "akusesarii",
+    "translations": { "it": "accessori, gioielli", "en": "accessories" },
+    "tags": ["object", "clothes"]
+  },
+  {
+    "word": "Mサイズ",
+    "reading": "エムサイズ",
+    "romaji": "emu saizu",
+    "translations": { "it": "taglia M", "en": "size M" },
+    "tags": ["object", "clothes", "shopping"]
+  },
+  {
+    "word": "レジ",
+    "reading": "レジ",
+    "romaji": "reji",
+    "translations": { "it": "cassa (negozio)", "en": "(store) register" },
+    "tags": ["object", "shopping"]
+  },
+  {
+    "word": "セール",
+    "reading": "セール",
+    "romaji": "seeru",
+    "translations": { "it": "saldi", "en": "sale" },
+    "tags": ["object", "shopping"]
+  },
+  {
+    "word": "無料",
+    "reading": "むりょう",
+    "romaji": "muryou",
+    "translations": { "it": "gratis", "en": "free of charge" },
+    "tags": ["shopping"]
+  },
+  {
+    "word": "ポイントカード",
+    "reading": "ポイントカード",
+    "romaji": "pointokaado",
+    "translations": { "it": "carta fedeltà", "en": "point card" },
+    "tags": ["object", "shopping"]
+  },
+  {
+    "word": "クレジットカード",
+    "reading": "クレジットカード",
+    "romaji": "kurejittokaado",
+    "translations": { "it": "carta di credito", "en": "credit card" },
+    "tags": ["object", "shopping"]
+  },
+  {
+    "word": "鍵",
+    "reading": "かぎ",
+    "romaji": "kagi",
+    "translations": { "it": "chiave", "en": "key" },
+    "tags": ["object"]
+  },
+  {
+    "word": "パスワード",
+    "reading": "パスワード",
+    "romaji": "pasuwaado",
+    "translations": { "it": "password", "en": "password" },
+    "tags": ["object", "technology"]
+  },
+  {
+    "word": "タオル",
+    "reading": "タオル",
+    "romaji": "taoru",
+    "translations": { "it": "asciugamano", "en": "towel" },
+    "tags": ["object"]
+  },
+  {
+    "word": "コーヒーメーカー",
+    "reading": "コーヒーメーカー",
+    "romaji": "koohiimeekaa",
+    "translations": { "it": "macchina del caffè", "en": "coffee maker" },
+    "tags": ["object"]
+  },
+  {
+    "word": "籠",
+    "reading": "かご",
+    "romaji": "kago",
+    "translations": { "it": "cestino, paniere", "en": "basket" },
+    "tags": ["object"]
+  },
+  {
+    "word": "スプーン",
+    "reading": "スプーン",
+    "romaji": "supuun",
+    "translations": { "it": "cucchiaio", "en": "spoon" },
+    "tags": ["object"]
+  },
+  {
+    "word": "引き出し",
+    "reading": "ひきだし",
+    "romaji": "hikidashi",
+    "translations": { "it": "cassetto", "en": "drawer" },
+    "tags": ["object"]
+  },
+  {
+    "word": "茶碗",
+    "reading": "ちゃわん",
+    "romaji": "chawan",
+    "translations": { "it": "ciotola (per il riso)", "en": "rice bowl" },
+    "tags": ["object"]
+  },
+  {
+    "word": "箸",
+    "reading": "はし",
+    "romaji": "hashi",
+    "translations": { "it": "bacchette", "en": "chopsticks" },
+    "tags": ["object"]
+  },
+  {
+    "word": "メッセージ",
+    "reading": "メッセージ",
+    "romaji": "messeeji",
+    "translations": { "it": "messaggio", "en": "message" },
+    "tags": ["object", "technology"]
+  },
+  {
+    "word": "タバコ",
+    "reading": "タバコ",
+    "romaji": "tabako",
+    "translations": { "it": "tabacco, sigaretta", "en": "tobacco, cigarette" },
+    "tags": ["object"]
+  }
+]

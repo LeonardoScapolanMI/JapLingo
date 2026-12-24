@@ -12,7 +12,21 @@ export interface DefaultWordlist {
 }
 
 /** The starter lists shipped with the app, importable from Settings. */
-export const DEFAULT_WORDLISTS: readonly DefaultWordlist[] = [{ id: 'days', file: 'days.json' }]
+export const DEFAULT_WORDLISTS: readonly DefaultWordlist[] = [
+  { id: 'days', file: 'days.json' },
+  { id: 'numbers', file: 'numbers.json' },
+  { id: 'time', file: 'time.json' },
+  { id: 'basics', file: 'basics.json' },
+  { id: 'school', file: 'school.json' },
+  { id: 'verbs', file: 'verbs.json' },
+  { id: 'adjectives', file: 'adjectives.json' },
+  { id: 'people', file: 'people.json' },
+  { id: 'places', file: 'places.json' },
+  { id: 'countries', file: 'countries.json' },
+  { id: 'hobbies', file: 'hobbies.json' },
+  { id: 'food', file: 'food.json' },
+  { id: 'objects', file: 'objects.json' },
+]
 
 /**
  * Imports a default wordlist: fetches its file and merges it into the

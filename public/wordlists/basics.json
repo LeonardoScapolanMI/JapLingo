@@ -1,0 +1,539 @@
+[
+  {
+    "word": "おはようございます",
+    "reading": "おはようございます",
+    "romaji": "ohayou gozaimasu",
+    "translations": { "it": "buongiorno (la mattina)", "en": "good morning" },
+    "tags": ["greeting"]
+  },
+  {
+    "word": "こんにちは",
+    "reading": "こんにちは",
+    "romaji": "konnichiwa",
+    "translations": { "it": "buongiorno; ciao (il giorno)", "en": "hello; good afternoon" },
+    "tags": ["greeting"]
+  },
+  {
+    "word": "今晩は",
+    "reading": "こんばんは",
+    "romaji": "konbanwa",
+    "translations": { "it": "buonasera", "en": "good evening" },
+    "tags": ["greeting"],
+    "notes": "Saluto, scritto in kana."
+  },
+  {
+    "word": "さようなら",
+    "reading": "さようなら",
+    "romaji": "sayounara",
+    "translations": { "it": "arrivederci", "en": "goodbye" },
+    "tags": ["greeting"]
+  },
+  {
+    "word": "またね",
+    "reading": "またね",
+    "romaji": "mata ne",
+    "translations": { "it": "a presto", "en": "see you" },
+    "tags": ["greeting"]
+  },
+  {
+    "word": "すみません",
+    "reading": "すみません",
+    "romaji": "sumimasen",
+    "translations": { "it": "scusi; mi dispiace", "en": "excuse me; I'm sorry" },
+    "tags": ["greeting", "politeness"]
+  },
+  {
+    "word": "お元気ですか",
+    "reading": "おげんきですか",
+    "romaji": "ogenki desu ka",
+    "translations": { "it": "come stai?", "en": "how are you?" },
+    "tags": ["greeting", "expression"]
+  },
+  {
+    "word": "初めまして",
+    "reading": "はじめまして",
+    "romaji": "hajimemashite",
+    "translations": { "it": "piacere (di conoscerti)", "en": "nice to meet you" },
+    "tags": ["greeting", "introduction"]
+  },
+  {
+    "word": "よろしくお願いします",
+    "reading": "よろしくおねがいします",
+    "romaji": "yoroshiku onegaishimasu",
+    "translations": { "it": "piacere di conoscerti (formula)", "en": "pleased to meet you (set phrase)" },
+    "tags": ["greeting", "politeness"]
+  },
+  {
+    "word": "いらっしゃい",
+    "reading": "いらっしゃい",
+    "romaji": "irasshai",
+    "translations": { "it": "benvenuto", "en": "welcome" },
+    "tags": ["greeting", "politeness"],
+    "notes": "Nei negozi: いらっしゃいませ (irasshaimase)."
+  },
+  {
+    "word": "ありがとうございます",
+    "reading": "ありがとうございます",
+    "romaji": "arigatou gozaimasu",
+    "translations": { "it": "grazie mille", "en": "thank you very much" },
+    "tags": ["greeting", "politeness"]
+  },
+  {
+    "word": "ください",
+    "reading": "ください",
+    "romaji": "kudasai",
+    "translations": { "it": "per favore (dammi ~)", "en": "please (give me)" },
+    "tags": ["politeness"]
+  },
+  {
+    "word": "お願いします",
+    "reading": "おねがいします",
+    "romaji": "onegaishimasu",
+    "translations": { "it": "per favore", "en": "please (polite request)" },
+    "tags": ["politeness"]
+  },
+  {
+    "word": "私",
+    "reading": "わたし",
+    "romaji": "watashi",
+    "translations": { "it": "io", "en": "I" },
+    "tags": ["people"]
+  },
+  {
+    "word": "私達",
+    "reading": "わたしたち",
+    "romaji": "watashitachi",
+    "translations": { "it": "noi", "en": "we" },
+    "tags": ["people"]
+  },
+  {
+    "word": "〜さん",
+    "reading": "〜さん",
+    "romaji": "san",
+    "translations": { "it": "signore/signora (suffisso di cortesia)", "en": "Mr./Ms. (honorific suffix)" },
+    "tags": ["politeness"]
+  },
+  {
+    "word": "ええと",
+    "reading": "ええと",
+    "romaji": "eeto",
+    "translations": { "it": "ehm, uhm", "en": "um, let's see" },
+    "tags": ["expression"]
+  },
+  {
+    "word": "じゃあ",
+    "reading": "じゃあ",
+    "romaji": "jaa",
+    "translations": { "it": "allora", "en": "well then" },
+    "tags": ["expression"]
+  },
+  {
+    "word": "でも",
+    "reading": "でも",
+    "romaji": "demo",
+    "translations": { "it": "ma", "en": "but" },
+    "tags": ["expression"]
+  },
+  {
+    "word": "はい",
+    "reading": "はい",
+    "romaji": "hai",
+    "translations": { "it": "sì", "en": "yes" },
+    "tags": ["expression"]
+  },
+  {
+    "word": "いいえ",
+    "reading": "いいえ",
+    "romaji": "iie",
+    "translations": { "it": "no", "en": "no" },
+    "tags": ["expression"]
+  },
+  {
+    "word": "です",
+    "reading": "です",
+    "romaji": "desu",
+    "translations": { "it": "sono/è (copula cortese)", "en": "to be (polite copula)" },
+    "tags": ["expression", "grammar"]
+  },
+  {
+    "word": "じゃないです",
+    "reading": "じゃないです",
+    "romaji": "ja nai desu",
+    "translations": { "it": "non sono/non è", "en": "is not (polite)" },
+    "tags": ["expression", "grammar"]
+  },
+  {
+    "word": "大丈夫",
+    "reading": "だいじょうぶ",
+    "romaji": "daijoubu",
+    "translations": { "it": "va bene; sicuro", "en": "okay; all right" },
+    "tags": ["expression"]
+  },
+  {
+    "word": "は",
+    "reading": "わ",
+    "romaji": "wa",
+    "translations": { "it": "particella di tema (chi/se ne parla)", "en": "topic particle" },
+    "tags": ["particle"],
+    "notes": "Si scrive は ma si legge わ."
+  },
+  {
+    "word": "が",
+    "reading": "が",
+    "romaji": "ga",
+    "translations": { "it": "particella di soggetto", "en": "subject particle" },
+    "tags": ["particle"]
+  },
+  {
+    "word": "を",
+    "reading": "を",
+    "romaji": "o",
+    "translations": { "it": "particella di oggetto", "en": "object particle" },
+    "tags": ["particle"]
+  },
+  {
+    "word": "に",
+    "reading": "に",
+    "romaji": "ni",
+    "translations": { "it": "a/in (luogo, tempo); a (persona)", "en": "to, at, in (location, time)" },
+    "tags": ["particle"]
+  },
+  {
+    "word": "の",
+    "reading": "の",
+    "romaji": "no",
+    "translations": { "it": "di (possessivo)", "en": "'s, of (possessive)" },
+    "tags": ["particle"]
+  },
+  {
+    "word": "と",
+    "reading": "と",
+    "romaji": "to",
+    "translations": { "it": "e (tra nomi); con (qualcuno)", "en": "and (between nouns); with (someone)" },
+    "tags": ["particle"]
+  },
+  {
+    "word": "も",
+    "reading": "も",
+    "romaji": "mo",
+    "translations": { "it": "anche", "en": "also, too" },
+    "tags": ["particle"]
+  },
+  {
+    "word": "か",
+    "reading": "か",
+    "romaji": "ka",
+    "translations": { "it": "particella interrogativa", "en": "question particle" },
+    "tags": ["particle", "question"]
+  },
+  {
+    "word": "これ",
+    "reading": "これ",
+    "romaji": "kore",
+    "translations": { "it": "questo (vicino a chi parla)", "en": "this (one)" },
+    "tags": ["demonstrative"]
+  },
+  {
+    "word": "それ",
+    "reading": "それ",
+    "romaji": "sore",
+    "translations": { "it": "quello (vicino a chi ascolta)", "en": "that (one)" },
+    "tags": ["demonstrative"]
+  },
+  {
+    "word": "あれ",
+    "reading": "あれ",
+    "romaji": "are",
+    "translations": { "it": "quello (lontano da entrambi)", "en": "that (one over there)" },
+    "tags": ["demonstrative"]
+  },
+  {
+    "word": "この",
+    "reading": "この",
+    "romaji": "kono",
+    "translations": { "it": "questo ~ (seguito da nome)", "en": "this (before a noun)" },
+    "tags": ["demonstrative"]
+  },
+  {
+    "word": "その",
+    "reading": "その",
+    "romaji": "sono",
+    "translations": { "it": "quel ~ (vicino a chi ascolta, seguito da nome)", "en": "that (near the listener, before a noun)" },
+    "tags": ["demonstrative"]
+  },
+  {
+    "word": "あの",
+    "reading": "あの",
+    "romaji": "ano",
+    "translations": { "it": "quel ~ (lontano da entrambi); ehm... (esitazione)", "en": "that (over there, before a noun); um..." },
+    "tags": ["demonstrative", "expression"]
+  },
+  {
+    "word": "どれ",
+    "reading": "どれ",
+    "romaji": "dore",
+    "translations": { "it": "quale", "en": "which (one)" },
+    "tags": ["question", "demonstrative"]
+  },
+  {
+    "word": "こちら",
+    "reading": "こちら",
+    "romaji": "kochira",
+    "translations": { "it": "questo (cortese); di qua", "en": "this one (polite); this way" },
+    "tags": ["demonstrative", "politeness"]
+  },
+  {
+    "word": "何",
+    "reading": "なに",
+    "romaji": "nani",
+    "translations": { "it": "cosa", "en": "what" },
+    "tags": ["question"],
+    "notes": "Davanti ad alcune parole si legge なん (nan)."
+  },
+  {
+    "word": "何ですか",
+    "reading": "なんですか",
+    "romaji": "nan desu ka",
+    "translations": { "it": "cos'è?", "en": "what is it?" },
+    "tags": ["question", "expression"]
+  },
+  {
+    "word": "誰",
+    "reading": "だれ",
+    "romaji": "dare",
+    "translations": { "it": "chi", "en": "who" },
+    "tags": ["question"]
+  },
+  {
+    "word": "誰ですか",
+    "reading": "だれですか",
+    "romaji": "dare desu ka",
+    "translations": { "it": "chi è?", "en": "who is it?" },
+    "tags": ["question", "expression"]
+  },
+  {
+    "word": "どう",
+    "reading": "どう",
+    "romaji": "dou",
+    "translations": { "it": "com'è?", "en": "how" },
+    "tags": ["question"]
+  },
+  {
+    "word": "どうやって",
+    "reading": "どうやって",
+    "romaji": "douyatte",
+    "translations": { "it": "come (in che modo)", "en": "how (by what means)" },
+    "tags": ["question"]
+  },
+  {
+    "word": "どんな",
+    "reading": "どんな",
+    "romaji": "donna",
+    "translations": { "it": "che tipo di", "en": "what kind of" },
+    "tags": ["question"]
+  },
+  {
+    "word": "どの",
+    "reading": "どの",
+    "romaji": "dono",
+    "translations": { "it": "quale (seguito da nome)", "en": "which (before a noun)" },
+    "tags": ["question", "demonstrative"]
+  },
+  {
+    "word": "いくら",
+    "reading": "いくら",
+    "romaji": "ikura",
+    "translations": { "it": "quanto (prezzo)", "en": "how much" },
+    "tags": ["question"]
+  },
+  {
+    "word": "いつ",
+    "reading": "いつ",
+    "romaji": "itsu",
+    "translations": { "it": "quando", "en": "when" },
+    "tags": ["question"]
+  },
+  {
+    "word": "なぜ",
+    "reading": "なぜ",
+    "romaji": "naze",
+    "translations": { "it": "perché", "en": "why" },
+    "tags": ["question"]
+  },
+  {
+    "word": "どのくらい",
+    "reading": "どのくらい",
+    "romaji": "donokurai",
+    "translations": { "it": "quanto (tempo o quantità)", "en": "how long, how much" },
+    "tags": ["question"]
+  },
+  {
+    "word": "質問",
+    "reading": "しつもん",
+    "romaji": "shitsumon",
+    "translations": { "it": "domanda", "en": "question" },
+    "tags": ["question"]
+  },
+  {
+    "word": "本当に",
+    "reading": "ほんとうに",
+    "romaji": "hontouni",
+    "translations": { "it": "davvero", "en": "really" },
+    "tags": ["expression", "adverb"]
+  },
+  {
+    "word": "少し",
+    "reading": "すこし",
+    "romaji": "sukoshi",
+    "translations": { "it": "un po'", "en": "a little" },
+    "tags": ["expression", "adverb"]
+  },
+  {
+    "word": "たくさん",
+    "reading": "たくさん",
+    "romaji": "takusan",
+    "translations": { "it": "molto, molti", "en": "a lot" },
+    "tags": ["expression", "adverb"]
+  },
+  {
+    "word": "あまり",
+    "reading": "あまり",
+    "romaji": "amari",
+    "translations": { "it": "non molto (con verbi negativi)", "en": "not very (with negatives)" },
+    "tags": ["expression", "adverb"],
+    "notes": "Si usa con la negazione: あまり好きじゃないです = non mi piace molto."
+  },
+  {
+    "word": "多分",
+    "reading": "たぶん",
+    "romaji": "tabun",
+    "translations": { "it": "forse", "en": "maybe" },
+    "tags": ["expression", "adverb"]
+  },
+  {
+    "word": "まだ",
+    "reading": "まだ",
+    "romaji": "mada",
+    "translations": { "it": "ancora; non ancora", "en": "still; not yet" },
+    "tags": ["expression", "adverb"]
+  },
+  {
+    "word": "ね",
+    "reading": "ね",
+    "romaji": "ne",
+    "translations": { "it": "..., vero? (fine frase)", "en": "right? (sentence-final)" },
+    "tags": ["particle", "expression"]
+  },
+  {
+    "word": "まず",
+    "reading": "まず",
+    "romaji": "mazu",
+    "translations": { "it": "innanzitutto, per prima cosa", "en": "first of all" },
+    "tags": ["expression", "adverb"]
+  },
+  {
+    "word": "〜達",
+    "reading": "〜たち",
+    "romaji": "tachi",
+    "translations": { "it": "~ e gli altri (plurale di persone)", "en": "(pluralizer for people)" },
+    "tags": ["particle", "grammar"]
+  },
+  {
+    "word": "一人で",
+    "reading": "ひとりで",
+    "romaji": "hitori de",
+    "translations": { "it": "da solo", "en": "alone" },
+    "tags": ["expression"]
+  },
+  {
+    "word": "一緒に",
+    "reading": "いっしょに",
+    "romaji": "isshoni",
+    "translations": { "it": "insieme", "en": "together" },
+    "tags": ["expression"]
+  },
+  {
+    "word": "これから",
+    "reading": "これから",
+    "romaji": "korekara",
+    "translations": { "it": "d'ora in poi", "en": "from now on" },
+    "tags": ["expression"]
+  },
+  {
+    "word": "暇",
+    "reading": "ひま",
+    "romaji": "hima",
+    "translations": { "it": "libero (avere tempo)", "en": "free (time)" },
+    "tags": ["expression"]
+  },
+  {
+    "word": "皆",
+    "reading": "みんな",
+    "romaji": "minna",
+    "translations": { "it": "tutti", "en": "everyone" },
+    "tags": ["expression"]
+  },
+  {
+    "word": "もっと",
+    "reading": "もっと",
+    "romaji": "motto",
+    "translations": { "it": "di più", "en": "more" },
+    "tags": ["expression", "adverb"]
+  },
+  {
+    "word": "全部で",
+    "reading": "ぜんぶで",
+    "romaji": "zenbu de",
+    "translations": { "it": "in totale", "en": "in total" },
+    "tags": ["expression"]
+  },
+  {
+    "word": "すぐ",
+    "reading": "すぐ",
+    "romaji": "sugu",
+    "translations": { "it": "subito, proprio (es. すぐ上 = subito sopra)", "en": "right away; just (above)" },
+    "tags": ["expression", "adverb"]
+  },
+  {
+    "word": "最後",
+    "reading": "さいご",
+    "romaji": "saigo",
+    "translations": { "it": "ultimo, finale", "en": "the last, the end" },
+    "tags": ["expression"]
+  },
+  {
+    "word": "予定",
+    "reading": "よてい",
+    "romaji": "yotei",
+    "translations": { "it": "impegno, programma", "en": "plan, appointment" },
+    "tags": ["expression"]
+  },
+  {
+    "word": "具合",
+    "reading": "ぐあい",
+    "romaji": "guai",
+    "translations": { "it": "salute, condizione", "en": "condition, how one feels" },
+    "tags": ["expression", "health"]
+  },
+  {
+    "word": "調子が悪い",
+    "reading": "ちょうしが わるい",
+    "romaji": "choushi ga warui",
+    "translations": { "it": "non stare bene", "en": "to not feel well" },
+    "tags": ["expression", "health"]
+  },
+  {
+    "word": "アレルギー",
+    "reading": "アレルギー",
+    "romaji": "arerugii",
+    "translations": { "it": "allergia", "en": "allergy" },
+    "tags": ["health"]
+  },
+  {
+    "word": "ネットで",
+    "reading": "ネットで",
+    "romaji": "netto de",
+    "translations": { "it": "online", "en": "online, on the net" },
+    "tags": ["expression", "technology"]
+  }
+]

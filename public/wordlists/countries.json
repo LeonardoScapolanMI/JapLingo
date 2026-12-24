@@ -1,0 +1,150 @@
+[
+  {
+    "word": "日本",
+    "reading": "にほん",
+    "romaji": "nihon",
+    "translations": { "it": "Giappone", "en": "Japan" },
+    "tags": ["country"]
+  },
+  {
+    "word": "韓国",
+    "reading": "かんこく",
+    "romaji": "kankoku",
+    "translations": { "it": "Corea del Sud", "en": "South Korea" },
+    "tags": ["country"]
+  },
+  {
+    "word": "イギリス",
+    "reading": "イギリス",
+    "romaji": "igirisu",
+    "translations": { "it": "Inghilterra", "en": "England, UK" },
+    "tags": ["country"]
+  },
+  {
+    "word": "中国",
+    "reading": "ちゅうごく",
+    "romaji": "chuugoku",
+    "translations": { "it": "Cina", "en": "China" },
+    "tags": ["country"]
+  },
+  {
+    "word": "オーストラリア",
+    "reading": "オーストラリア",
+    "romaji": "oosutoraria",
+    "translations": { "it": "Australia", "en": "Australia" },
+    "tags": ["country"]
+  },
+  {
+    "word": "台湾",
+    "reading": "たいわん",
+    "romaji": "taiwan",
+    "translations": { "it": "Taiwan", "en": "Taiwan" },
+    "tags": ["country"]
+  },
+  {
+    "word": "インドネシア",
+    "reading": "インドネシア",
+    "romaji": "indoneshia",
+    "translations": { "it": "Indonesia", "en": "Indonesia" },
+    "tags": ["country"]
+  },
+  {
+    "word": "ソウル",
+    "reading": "ソウル",
+    "romaji": "souru",
+    "translations": { "it": "Seul", "en": "Seoul" },
+    "tags": ["city"]
+  },
+  {
+    "word": "フランス",
+    "reading": "フランス",
+    "romaji": "furansu",
+    "translations": { "it": "Francia", "en": "France" },
+    "tags": ["country"]
+  },
+  {
+    "word": "ドイツ",
+    "reading": "ドイツ",
+    "romaji": "doitsu",
+    "translations": { "it": "Germania", "en": "Germany" },
+    "tags": ["country"]
+  },
+  {
+    "word": "フィリピン",
+    "reading": "フィリピン",
+    "romaji": "firipin",
+    "translations": { "it": "Filippine", "en": "Philippines" },
+    "tags": ["country"]
+  },
+  {
+    "word": "〜人",
+    "reading": "〜じん",
+    "romaji": "jin",
+    "translations": { "it": "suffisso di nazionalità (es. イタリア人)", "en": "nationality suffix (e.g. イタリア人)" },
+    "tags": ["country", "grammar"]
+  },
+  {
+    "word": "出身",
+    "reading": "しゅっしん",
+    "romaji": "shusshin",
+    "translations": { "it": "originario di", "en": "from (one's origin)" },
+    "tags": ["country", "introduction"],
+    "notes": "東京出身 = originario di Tokyo."
+  },
+  {
+    "word": "言語",
+    "reading": "げんご",
+    "romaji": "gengo",
+    "translations": { "it": "lingua", "en": "language" },
+    "tags": ["language"]
+  },
+  {
+    "word": "日本語",
+    "reading": "にほんご",
+    "romaji": "nihongo",
+    "translations": { "it": "giapponese", "en": "Japanese (language)" },
+    "tags": ["language"]
+  },
+  {
+    "word": "中国語",
+    "reading": "ちゅうごくご",
+    "romaji": "chuugokugo",
+    "translations": { "it": "cinese", "en": "Chinese (language)" },
+    "tags": ["language"]
+  },
+  {
+    "word": "英語",
+    "reading": "えいご",
+    "romaji": "eigo",
+    "translations": { "it": "inglese", "en": "English (language)" },
+    "tags": ["language"]
+  },
+  {
+    "word": "韓国語",
+    "reading": "かんこくご",
+    "romaji": "kankokugo",
+    "translations": { "it": "coreano", "en": "Korean (language)" },
+    "tags": ["language"]
+  },
+  {
+    "word": "ドイツ語",
+    "reading": "ドイツご",
+    "romaji": "doitsugo",
+    "translations": { "it": "tedesco", "en": "German (language)" },
+    "tags": ["language"]
+  },
+  {
+    "word": "タガログ語",
+    "reading": "タガログご",
+    "romaji": "tagarogugo",
+    "translations": { "it": "tagalog", "en": "Tagalog (language)" },
+    "tags": ["language"]
+  },
+  {
+    "word": "スペイン語",
+    "reading": "スペインご",
+    "romaji": "supeingo",
+    "translations": { "it": "spagnolo", "en": "Spanish (language)" },
+    "tags": ["language"]
+  }
+]
