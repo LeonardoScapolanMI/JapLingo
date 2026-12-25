@@ -462,6 +462,13 @@
     "tags": ["animal"]
   },
   {
+    "word": "カメレオン",
+    "reading": "カメレオン",
+    "romaji": "kamereon",
+    "translations": { "it": "camaleonte", "en": "chameleon" },
+    "tags": ["animal"]
+  },
+  {
     "word": "デート",
     "reading": "デート",
     "romaji": "deeto",

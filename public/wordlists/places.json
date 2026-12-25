@@ -112,6 +112,14 @@
     "tags": ["position"]
   },
   {
+    "word": "隅",
+    "reading": "すみ",
+    "romaji": "sumi",
+    "translations": { "it": "angolo", "en": "corner" },
+    "tags": ["place", "position"],
+    "notes": "L'angolo interno di una stanza o di un mobile; 角 (かど) è lo spigolo esterno."
+  },
+  {
     "word": "駅",
     "reading": "えき",
     "romaji": "eki",

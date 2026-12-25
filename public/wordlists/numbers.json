@@ -258,6 +258,28 @@
     "tags": ["counter", "animal"]
   },
   {
+    "word": "三匹",
+    "reading": "さんびき",
+    "romaji": "sanbiki",
+    "translations": { "it": "tre (piccoli animali)", "en": "three (small animals)" },
+    "tags": ["counter", "animal"]
+  },
+  {
+    "word": "四匹",
+    "reading": "よんひき",
+    "romaji": "yonhiki",
+    "translations": { "it": "quattro (piccoli animali)", "en": "four (small animals)" },
+    "tags": ["counter", "animal"]
+  },
+  {
+    "word": "何匹",
+    "reading": "なんびき",
+    "romaji": "nanbiki",
+    "translations": { "it": "quanti (piccoli animali)?", "en": "how many (small animals)?" },
+    "tags": ["counter", "animal", "question"],
+    "notes": "La lettura di 匹 cambia con il numero: 一匹 ippiki, 二匹 nihiki, 三匹 sanbiki, 四匹 yonhiki."
+  },
+  {
     "word": "何階",
     "reading": "なんがい",
     "romaji": "nangai",

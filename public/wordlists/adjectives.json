@@ -135,6 +135,13 @@
     "tags": ["adjective", "na-adjective"]
   },
   {
+    "word": "カラフル",
+    "reading": "カラフル",
+    "romaji": "karafuru",
+    "translations": { "it": "colorato, vivace", "en": "colorful" },
+    "tags": ["adjective", "na-adjective"]
+  },
+  {
     "word": "温かい",
     "reading": "あたたかい",
     "romaji": "atatakai",

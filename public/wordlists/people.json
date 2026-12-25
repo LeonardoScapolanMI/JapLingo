@@ -163,6 +163,21 @@
     "tags": ["body"]
   },
   {
+    "word": "口",
+    "reading": "くち",
+    "romaji": "kuchi",
+    "translations": { "it": "bocca", "en": "mouth" },
+    "tags": ["body"]
+  },
+  {
+    "word": "鼻",
+    "reading": "はな",
+    "romaji": "hana",
+    "translations": { "it": "naso", "en": "nose" },
+    "tags": ["body"],
+    "notes": "Stesso suono di 花 (はな, fiore), ma kanji e significato diversi."
+  },
+  {
     "word": "家族",
     "reading": "かぞく",
     "romaji": "kazoku",

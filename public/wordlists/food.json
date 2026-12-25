@@ -316,6 +316,13 @@
     "tags": ["food"]
   },
   {
+    "word": "トマト",
+    "reading": "トマト",
+    "romaji": "tomato",
+    "translations": { "it": "pomodoro", "en": "tomato" },
+    "tags": ["food"]
+  },
+  {
     "word": "醤油",
     "reading": "しょうゆ",
     "romaji": "shouyu",
